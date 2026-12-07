@@ -60,3 +60,8 @@ venv.bak/
 *.log
 scratch/
 tmp/
+
+# Large local 2k+ image & augmented datasets (generated locally via scripts)
+data/food_images_raw/
+data/food_dataset_split/
+

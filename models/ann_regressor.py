@@ -124,7 +124,7 @@ def train_calorie_regressor(
         raw_num = np.array(raw_num_list, dtype=np.float32)
         targets = np.array(targets_list, dtype=np.float32)
     else:
-        df = generate_ann_training_dataset(num_samples=6000, random_seed=42)
+        df = generate_ann_training_dataset(num_samples=10000, random_seed=42)
         class_ids = df["class_idx"].values
         raw_num = df[["portion_grams", "protein_g", "carbs_g", "fat_g", "fiber_g"]].values
         targets = df["calories_kcal"].values
@@ -249,7 +249,10 @@ def load_calorie_regressor(model_path: str, device: torch.device = None) -> Tupl
     with open(meta_path, "r") as f:
         meta = json.load(f)
 
-    state_dict = torch.load(model_path, map_location=device)
+    try:
+        state_dict = torch.load(model_path, map_location=device, weights_only=True)
+    except TypeError:
+        state_dict = torch.load(model_path, map_location=device)
     saved_num_classes = (
         state_dict["class_embedding.weight"].shape[0]
         if "class_embedding.weight" in state_dict

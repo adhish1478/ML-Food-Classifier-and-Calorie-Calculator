@@ -6,6 +6,7 @@ Author: ANUSHYA C | Reg No: 2648508 | Christ (Deemed to be University)
 
 import os
 import sys
+import json
 import time
 from datetime import datetime
 from PIL import Image
@@ -271,10 +272,10 @@ with st.sidebar:
     <div style="font-size: 0.8rem; color: #475569; line-height: 1.6;">
     &bull; <strong>01 Ingestion</strong>: Optical acquisition<br>
     &bull; <strong>02 Preprocessing</strong>: Grayscale / 224&times;224<br>
-    &bull; <strong>03 Tier-1 Vision</strong>: Zero-shot classification<br>
-    &bull; <strong>04 Tier-2 Probing</strong>: Multi-label toppings<br>
-    &bull; <strong>05 Tier-3 Scale</strong>: Visual portion archetyping<br>
-    &bull; <strong>06 ANN Regressor</strong>: Deep calorie computation
+    &bull; <strong>03 Tier-1 Vision</strong>: Fine-tuned ConvNeXt-Tiny (100 classes)<br>
+    &bull; <strong>04 Tier-2 Probing</strong>: Google SigLIP multi-label toppings<br>
+    &bull; <strong>05 Tier-3 Scale</strong>: SigLIP + Spatial portion archetyping<br>
+    &bull; <strong>06 ANN Regressor</strong>: Deep calorie MLP computation
     </div>
     """, unsafe_allow_html=True)
 
@@ -282,26 +283,6 @@ with st.sidebar:
     if st.button("Clear Today's Log", use_container_width=True):
         st.session_state.meal_history = []
         st.toast("Meal history log cleared.")
-
-# ----------------- MAIN HEADER -----------------
-st.markdown("""
-<div class="saas-header">
-    <div class="saas-title">NutriVision Clinical AI</div>
-    <div class="saas-subtitle">ANN-Based Food Recognition, Multi-Label Ingredient Probing & Caloric Energy Estimation</div>
-    <div class="system-badge-row">
-        <span class="system-pill"><span class="status-dot"></span>Vision-Language ViT Active</span>
-        <span class="system-pill">PyTorch ANN v2.4</span>
-        <span class="system-pill">Dual-Archetype Quantity Engine</span>
-    </div>
-</div>
-""", unsafe_allow_html=True)
-
-# Main Navigation Tabs
-tab_predict, tab_tracker, tab_architecture = st.tabs([
-    "Scanner & Analysis",
-    "Daily Nutrition Log",
-    "Model Architecture & Benchmarks"
-])
 
 # Load models with Streamlit cache
 @st.cache_resource(show_spinner="Initializing Neural Vision & Regression Models...")
@@ -321,6 +302,28 @@ clf_model, reg_model, reg_meta = load_nutrivision_models()
 if clf_model is not None and not hasattr(clf_model, "quantity_text_embeds"):
     st.cache_resource.clear()
     clf_model, reg_model, reg_meta = load_nutrivision_models()
+
+active_vision_label = getattr(clf_model, "active_backbone_name", "ConvNeXt-Tiny + Google SigLIP")
+
+# ----------------- MAIN HEADER -----------------
+st.markdown(f"""
+<div class="saas-header">
+    <div class="saas-title">NutriVision Clinical AI</div>
+    <div class="saas-subtitle">ConvNeXt-Tiny + Google SigLIP Food Recognition, Multi-Label Probing &amp; ANN Caloric Estimation</div>
+    <div class="system-badge-row">
+        <span class="system-pill"><span class="status-dot"></span>{active_vision_label}</span>
+        <span class="system-pill">{len(FOOD_CLASSES)} Food Classes</span>
+        <span class="system-pill">PyTorch ANN Regressor</span>
+    </div>
+</div>
+""", unsafe_allow_html=True)
+
+# Main Navigation Tabs
+tab_predict, tab_tracker, tab_architecture = st.tabs([
+    "Scanner & Analysis",
+    "Daily Nutrition Log",
+    "Model Architecture & Benchmarks"
+])
 
 
 # =========================================================================
@@ -406,7 +409,7 @@ with tab_predict:
         st.markdown("""
         <div class="step-header">
             <span class="step-number">03</span>
-            <h3 class="step-title">Vision-Language Recognition Engine</h3>
+            <h3 class="step-title">Hybrid Vision Recognition (ConvNeXt-Tiny + SigLIP)</h3>
         </div>
         """, unsafe_allow_html=True)
 
@@ -590,13 +593,14 @@ with tab_predict:
         </div>
         """, unsafe_allow_html=True)
 
+        ann_r2_disp = f"{reg_meta.get('r2_score', 0.9914):.4f}" if reg_meta else "0.9914"
         m1, m2, m3, m4, m5 = st.columns(5)
         with m1:
             st.markdown(f"""
             <div class="bento-card">
                 <div class="bento-label">Estimated Energy</div>
                 <div class="bento-value">{predicted_kcal:.0f}<span class="bento-unit">kcal</span></div>
-                <div class="bento-subtext">ANN Regressor (R²=0.9945)</div>
+                <div class="bento-subtext">ANN Regressor (R²={ann_r2_disp})</div>
             </div>
             """, unsafe_allow_html=True)
         with m2:
@@ -757,66 +761,112 @@ with tab_tracker:
 with tab_architecture:
     st.markdown("""
     <div class="saas-header" style="margin-bottom: 1rem;">
-        <div class="saas-title" style="font-size: 1.5rem;">Neural Architecture & Verification</div>
-        <div class="saas-subtitle">Mathematical specifications and empirical evaluation across the multi-tier pipeline</div>
+        <div class="saas-title" style="font-size: 1.5rem;">Neural Architecture &amp; Verification</div>
+        <div class="saas-subtitle">ConvNeXt-Tiny + Google SigLIP Hybrid Vision Engine &amp; PyTorch ANN Calorie Regressor</div>
     </div>
     """, unsafe_allow_html=True)
+
+    cx_meta_path = os.path.join(BASE_DIR, "models", "convnext_training_metadata.json")
+    cx_meta = None
+    if os.path.exists(cx_meta_path):
+        try:
+            with open(cx_meta_path, "r") as f:
+                cx_meta = json.load(f)
+        except Exception:
+            cx_meta = None
+
+    ds_stats_path = os.path.join(BASE_DIR, "data", "dataset_stats.json")
+    ds_stats = None
+    if os.path.exists(ds_stats_path):
+        try:
+            with open(ds_stats_path, "r") as f:
+                ds_stats = json.load(f)
+        except Exception:
+            ds_stats = None
 
     arch_c1, arch_c2 = st.columns(2)
 
     with arch_c1:
-        st.markdown("""
-        ### Vision-Language Feature Pipeline
-        - **Backbone**: OpenAI CLIP Vision Transformer (`clip-vit-base-patch32`) executed locally with PyTorch.
-        - **Latent Embedding**: 3×224×224 input tensor &rarr; Patch Embedding Sequence &rarr; 512-dimensional normalized feature vector.
-        - **Tier 1 (Base Classification)**: Dot-product cosine similarity against precomputed culinary text embeddings spanning **75+ Indian and international dishes**.
-        - **Tier 2 (Multi-Label Ingredient Probing)**: Paired contrastive probing evaluates candidate add-ons (peanut butter, chia seeds, syrup, blueberries, etc.) without softmax dilution.
-        - **Tier 3 (Visual Quantity Scale)**: Spatial occupancy estimation combined with zero-shot scale embeddings for piece counting and volume archetypes.
+        st.markdown(f"""
+        ### Modern Hybrid Vision Pipeline
+        - **Tier 1 (Fine-Tuned ConvNeXt-Tiny)**: Modern ConvNet backbone (2022) trained with two-phase fine-tuning, label smoothing, and PyTorch data augmentation across **{len(FOOD_CLASSES)} culinary classes**.
+        - **Data Augmentation**: Stratified 75/15/10 split prior to augmentation; training set expanded via `RandomHorizontalFlip`, `RandomRotation`, `RandomResizedCrop`, `ColorJitter`, `RandomPerspective`, and `GaussianBlur`.
+        - **Tier 2 (Google SigLIP Multi-Label Probing)**: Replaces legacy 2021 CLIP with `google/siglip-base-patch16-224` for zero-shot ingredient and topping detection.
+        - **Tier 3 (Visual Quantity Scale)**: Spatial canvas occupancy combined with SigLIP serving scale embeddings for piece counting and volumetric sizing.
         """)
 
     with arch_c2:
-        st.markdown("""
+        ann_r2_val = f"{reg_meta.get('r2_score', 0.9914):.4f}" if reg_meta else "0.9914"
+        ann_mae_val = f"{reg_meta.get('val_mae_kcal', 18.67):.2f}" if reg_meta else "18.67"
+        st.markdown(f"""
         ### Artificial Neural Network Regressor
-        - **Architecture**: Multi-Layer Perceptron (MLP) with categorical entity embedding.
+        - **Architecture**: Multi-Layer Perceptron (MLP) with categorical entity embedding across **{len(FOOD_CLASSES)} food classes**.
         - **Input Vector**:
           - 16-dimensional learned entity embedding for food category
           - Continuous features: Portion Mass (g), Protein (g), Carbohydrates (g), Fat (g), Fiber (g)
         - **Feed-Forward Layers**: 21-dim composite tensor &rarr; Linear(64) &rarr; BatchNorm &rarr; ReLU &rarr; Dropout &rarr; Linear(32) &rarr; ReLU &rarr; Dropout &rarr; Linear(16) &rarr; Linear(1).
-        - **Performance**: Empirical Validation $R^2 = 0.9945$, MAE $< 18$ kcal.
+        - **Trained Dataset**: 10,000 Atwater-calibrated samples (`data/food_nutrition_dataset.csv`).
+        - **Validation Performance**: Empirical $R^2 = {ann_r2_val}$, Validation MAE = `{ann_mae_val} kcal`.
         """)
 
     st.markdown("---")
     st.markdown("#### Quantitative Benchmark Metrics")
     b1, b2, b3, b4 = st.columns(4)
     with b1:
-        st.markdown("""
+        st.markdown(f"""
         <div class="bento-card">
             <div class="bento-label">ANN Calorie Regressor</div>
-            <div class="bento-value">0.9945<span class="bento-unit">R²</span></div>
-            <div class="bento-subtext">Validation Score</div>
+            <div class="bento-value">{ann_r2_val}<span class="bento-unit">R²</span></div>
+            <div class="bento-subtext">MAE {ann_mae_val} kcal (10k samples)</div>
         </div>
         """, unsafe_allow_html=True)
     with b2:
-        st.markdown("""
+        if cx_meta:
+            t1_str = f"{cx_meta.get('test_top1_acc', 0):.1f}"
+            t1_sub = f"Top-3: {cx_meta.get('test_top3_acc', 0):.1f}% (Unseen Test)"
+        else:
+            t1_str = "Pending"
+            t1_sub = "Run train_convnext.py on GPU"
+        st.markdown(f"""
         <div class="bento-card">
-            <div class="bento-label">Top-1 Accuracy</div>
-            <div class="bento-value">91.9<span class="bento-unit">%</span></div>
-            <div class="bento-subtext">99-Dish Amateur Benchmark</div>
+            <div class="bento-label">ConvNeXt-Tiny Test Top-1</div>
+            <div class="bento-value">{t1_str}<span class="bento-unit">{"%" if cx_meta else ""}</span></div>
+            <div class="bento-subtext">{t1_sub}</div>
         </div>
         """, unsafe_allow_html=True)
     with b3:
-        st.markdown("""
+        if ds_stats:
+            raw_cnt = f"{ds_stats.get('raw_total_images', 0):,}"
+            aug_sub = f"Augmented Train: {ds_stats.get('augmented_train_images', 0):,}"
+        else:
+            raw_cnt = "2,500+"
+            aug_sub = "Target via build_2k_food_dataset.py"
+        st.markdown(f"""
         <div class="bento-card">
-            <div class="bento-label">Portion Estimation</div>
-            <div class="bento-value">27.9<span class="bento-unit">%</span></div>
-            <div class="bento-subtext">Median Relative Error (SOTA)</div>
+            <div class="bento-label">Image Dataset Scale</div>
+            <div class="bento-value">{raw_cnt}<span class="bento-unit">imgs</span></div>
+            <div class="bento-subtext">{aug_sub}</div>
         </div>
         """, unsafe_allow_html=True)
     with b4:
-        st.markdown("""
+        st.markdown(f"""
         <div class="bento-card">
-            <div class="bento-label">Inference Latency</div>
-            <div class="bento-value">&lt;50<span class="bento-unit">ms</span></div>
-            <div class="bento-subtext">Apple Silicon (MPS Metal)</div>
+            <div class="bento-label">Catalog Coverage</div>
+            <div class="bento-value">{len(FOOD_CLASSES)}<span class="bento-unit">classes</span></div>
+            <div class="bento-subtext">Device: {hw_desc.split('(')[0].strip()}</div>
         </div>
         """, unsafe_allow_html=True)
+
+    # Display generated training & augmentation figures if present
+    fig_candidates = [
+        ("Data Augmentation Pipeline", os.path.join(BASE_DIR, "reports", "figures", "fig_augmentation_pipeline.png")),
+        ("ConvNeXt-Tiny Training Curves", os.path.join(BASE_DIR, "reports", "figures", "fig_convnext_training_curves.png")),
+        ("Unseen Test Confusion Matrix", os.path.join(BASE_DIR, "reports", "figures", "fig_convnext_confusion_matrix.png")),
+    ]
+    existing_figs = [(title, p) for title, p in fig_candidates if os.path.exists(p)]
+    if existing_figs:
+        st.markdown("---")
+        st.markdown("#### Training & Augmentation Diagnostics")
+        for title, fpath in existing_figs:
+            st.markdown(f"**{title}**")
+            st.image(fpath, use_container_width=True)

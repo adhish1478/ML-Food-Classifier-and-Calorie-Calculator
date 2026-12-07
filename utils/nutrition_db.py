@@ -677,6 +677,250 @@ FOOD_DATABASE = {
         "per_100g": {"calories": 95.0, "protein": 2.8, "carbs": 11.5, "fat": 4.2, "fiber": 3.5},
         "healthy_alternative": "Cook in coconut water with minimal oil; use green leafy vegetables.",
         "tags": ["Vegetarian", "High Fiber", "Antioxidant Rich"]
+    },
+    # ==================== Extended Catalog (Classes 74-100) ====================
+    "chana_masala": {
+        "display_name": "Chana Masala",
+        "cuisine": "North Indian",
+        "category": "Curry",
+        "default_portion_g": 250,
+        "per_100g": {"calories": 135.0, "protein": 6.4, "carbs": 19.2, "fat": 3.8, "fiber": 5.5},
+        "healthy_alternative": "Simmered chickpeas in tomato-ginger gravy with minimal oil and fresh coriander.",
+        "tags": ["High Fiber", "Plant Protein", "Vegan"]
+    },
+    "kadai_paneer": {
+        "display_name": "Kadai Paneer",
+        "cuisine": "North Indian",
+        "category": "Curry",
+        "default_portion_g": 250,
+        "per_100g": {"calories": 195.0, "protein": 8.2, "carbs": 7.8, "fat": 14.5, "fiber": 2.1},
+        "healthy_alternative": "Char-grilled paneer and bell peppers tossed in roasted coriander-tomato masala.",
+        "tags": ["Vegetarian", "Calcium Rich", "Low Carb"]
+    },
+    "malai_kofta": {
+        "display_name": "Malai Kofta",
+        "cuisine": "North Indian",
+        "category": "Curry",
+        "default_portion_g": 260,
+        "per_100g": {"calories": 225.0, "protein": 5.8, "carbs": 14.5, "fat": 16.0, "fiber": 1.9},
+        "healthy_alternative": "Air-fried paneer-lauki koftas in light cashew-tomato puree without heavy cream.",
+        "tags": ["Vegetarian", "Rich Gravy"]
+    },
+    "aloo_gobi": {
+        "display_name": "Aloo Gobi Masala",
+        "cuisine": "North Indian",
+        "category": "Main Course",
+        "default_portion_g": 220,
+        "per_100g": {"calories": 105.0, "protein": 2.6, "carbs": 14.8, "fat": 4.2, "fiber": 3.2},
+        "healthy_alternative": "Steam-roasted cauliflower and baby potatoes tossed with turmeric and cumin.",
+        "tags": ["Vegan", "High Fiber", "Low Calorie"]
+    },
+    "baingan_bharta": {
+        "display_name": "Baingan Bharta",
+        "cuisine": "North Indian",
+        "category": "Curry",
+        "default_portion_g": 220,
+        "per_100g": {"calories": 92.0, "protein": 2.1, "carbs": 9.8, "fat": 5.1, "fiber": 3.8},
+        "healthy_alternative": "Flame-charred smoky eggplant mash with green peas, onions, and minimal mustard oil.",
+        "tags": ["Vegan", "Low Calorie", "High Fiber"]
+    },
+    "tandoori_chicken": {
+        "display_name": "Tandoori Chicken",
+        "cuisine": "North Indian",
+        "category": "Lean Protein",
+        "default_portion_g": 240,
+        "per_100g": {"calories": 165.0, "protein": 23.5, "carbs": 2.8, "fat": 6.4, "fiber": 0.4},
+        "healthy_alternative": "Skinless yogurt-marinated chicken roasted in a clay tandoor with mint chutney.",
+        "tags": ["High Protein", "Keto Friendly", "Low Carb"]
+    },
+    "hyderabadi_haleem": {
+        "display_name": "Hyderabadi Haleem",
+        "cuisine": "Indian",
+        "category": "Main Course",
+        "default_portion_g": 300,
+        "per_100g": {"calories": 188.0, "protein": 11.2, "carbs": 18.0, "fat": 7.8, "fiber": 2.6},
+        "healthy_alternative": "Slow-cooked broken wheat and lean meat stew topped with caramelized onions and lemon.",
+        "tags": ["High Protein", "Nutrient Dense"]
+    },
+    "pongal": {
+        "display_name": "South Indian Ven Pongal",
+        "cuisine": "South Indian",
+        "category": "Breakfast",
+        "default_portion_g": 240,
+        "per_100g": {"calories": 142.0, "protein": 4.4, "carbs": 22.5, "fat": 3.9, "fiber": 1.6},
+        "healthy_alternative": "Millet pongal cooked with yellow moong dal, black pepper, and measured cow ghee.",
+        "tags": ["Vegetarian", "Comfort Food"]
+    },
+    "kachori": {
+        "display_name": "Khasta Kachori",
+        "cuisine": "Indian (Street Food)",
+        "category": "Snack",
+        "default_portion_g": 120,
+        "per_100g": {"calories": 320.0, "protein": 6.2, "carbs": 39.0, "fat": 15.5, "fiber": 3.0},
+        "healthy_alternative": "Baked whole-wheat moong dal kachori paired with tamarind-date chutney.",
+        "tags": ["Street Food", "Vegetarian", "High Energy"]
+    },
+    "pakora": {
+        "display_name": "Onion & Veg Pakora",
+        "cuisine": "Indian (Street Food)",
+        "category": "Snack",
+        "default_portion_g": 140,
+        "per_100g": {"calories": 275.0, "protein": 6.5, "carbs": 29.0, "fat": 14.8, "fiber": 3.4},
+        "healthy_alternative": "Air-fried besan (chickpea flour) vegetable fritters with fresh mint-cilantro dip.",
+        "tags": ["Street Food", "Gluten Free", "Vegetarian"]
+    },
+    "sabudana_khichdi": {
+        "display_name": "Sabudana Khichdi",
+        "cuisine": "Indian",
+        "category": "Breakfast / Snack",
+        "default_portion_g": 200,
+        "per_100g": {"calories": 182.0, "protein": 3.2, "carbs": 31.5, "fat": 5.0, "fiber": 1.2},
+        "healthy_alternative": "Lightly tempered tapioca pearls with roasted peanuts, curry leaves, and cucumber.",
+        "tags": ["Gluten Free", "Quick Energy", "Vegetarian"]
+    },
+    "kulfi": {
+        "display_name": "Malai Pista Kulfi",
+        "cuisine": "Indian",
+        "category": "Dessert",
+        "default_portion_g": 90,
+        "per_100g": {"calories": 220.0, "protein": 5.4, "carbs": 25.0, "fat": 11.0, "fiber": 0.3},
+        "healthy_alternative": "Low-fat saffron almond kulfi sweetened lightly with stevia or dates.",
+        "tags": ["Dessert", "Calcium Rich", "Vegetarian"]
+    },
+    "pho": {
+        "display_name": "Vietnamese Pho Soup",
+        "cuisine": "Asian",
+        "category": "Main Course",
+        "default_portion_g": 450,
+        "per_100g": {"calories": 78.0, "protein": 5.8, "carbs": 10.5, "fat": 1.5, "fiber": 0.9},
+        "healthy_alternative": "Aromatic bone-broth rice noodle soup loaded with fresh herbs, bean sprouts, and lean protein.",
+        "tags": ["Low Fat", "Hydrating", "Balanced"]
+    },
+    "bibimbap": {
+        "display_name": "Korean Bibimbap Bowl",
+        "cuisine": "Asian",
+        "category": "Main Course",
+        "default_portion_g": 360,
+        "per_100g": {"calories": 148.0, "protein": 7.6, "carbs": 19.5, "fat": 4.4, "fiber": 2.5},
+        "healthy_alternative": "Brown rice bibimbap with sautéed spinach, carrots, kimchi, egg, and light gochujang.",
+        "tags": ["Balanced", "Probiotic", "Nutrient Dense"]
+    },
+    "falafel_wrap": {
+        "display_name": "Falafel Pita Wrap",
+        "cuisine": "Middle Eastern",
+        "category": "Fast Food",
+        "default_portion_g": 240,
+        "per_100g": {"calories": 215.0, "protein": 7.8, "carbs": 27.5, "fat": 8.4, "fiber": 4.2},
+        "healthy_alternative": "Baked herb chickpea falafels wrapped in whole-wheat pita with cucumber tahini salad.",
+        "tags": ["Plant Protein", "High Fiber", "Vegetarian"]
+    },
+    "hummus_pita": {
+        "display_name": "Hummus & Pita Plate",
+        "cuisine": "Middle Eastern",
+        "category": "Snack",
+        "default_portion_g": 200,
+        "per_100g": {"calories": 210.0, "protein": 7.2, "carbs": 24.0, "fat": 9.8, "fiber": 4.6},
+        "healthy_alternative": "Pair classic chickpea tahini hummus with baked pita chips, carrot, and cucumber sticks.",
+        "tags": ["Heart Healthy", "Plant Protein", "Vegan"]
+    },
+    "hakka_noodles": {
+        "display_name": "Veg Hakka Noodles",
+        "cuisine": "Indo-Chinese",
+        "category": "Noodles",
+        "default_portion_g": 280,
+        "per_100g": {"calories": 158.0, "protein": 4.2, "carbs": 24.5, "fat": 4.8, "fiber": 2.2},
+        "healthy_alternative": "Whole-wheat noodles stir-fried on high flame with bell peppers, cabbage, and minimal soy.",
+        "tags": ["Vegetarian", "Fast Food"]
+    },
+    "manchurian": {
+        "display_name": "Gobi / Veg Manchurian",
+        "cuisine": "Indo-Chinese",
+        "category": "Snack",
+        "default_portion_g": 220,
+        "per_100g": {"calories": 185.0, "protein": 3.9, "carbs": 23.0, "fat": 8.6, "fiber": 2.5},
+        "healthy_alternative": "Air-fried cauliflower florets tossed in garlic-scallion ginger sauce.",
+        "tags": ["Vegetarian", "Street Food"]
+    },
+    "burrito_bowl": {
+        "display_name": "Mexican Burrito Bowl",
+        "cuisine": "Mexican",
+        "category": "Main Course",
+        "default_portion_g": 380,
+        "per_100g": {"calories": 142.0, "protein": 7.8, "carbs": 17.5, "fat": 4.6, "fiber": 3.8},
+        "healthy_alternative": "Cilantro-lime brown rice, black beans, grilled chicken or fajita veggies, salsa, and guacamole.",
+        "tags": ["High Fiber", "Balanced", "Nutrient Dense"]
+    },
+    "quesadilla": {
+        "display_name": "Cheese & Bean Quesadilla",
+        "cuisine": "Mexican",
+        "category": "Fast Food",
+        "default_portion_g": 200,
+        "per_100g": {"calories": 268.0, "protein": 11.4, "carbs": 24.5, "fat": 13.8, "fiber": 2.6},
+        "healthy_alternative": "Whole-grain corn tortilla quesadilla filled with black beans, reduced-fat cheese, and pico de gallo.",
+        "tags": ["High Protein", "Calcium Rich"]
+    },
+    "risotto": {
+        "display_name": "Creamy Mushroom Risotto",
+        "cuisine": "Italian",
+        "category": "Main Course",
+        "default_portion_g": 280,
+        "per_100g": {"calories": 152.0, "protein": 4.5, "carbs": 21.5, "fat": 5.2, "fiber": 1.1},
+        "healthy_alternative": "Barley or brown Arborio risotto with wild mushrooms and light parmesan.",
+        "tags": ["Vegetarian", "Comfort Food"]
+    },
+    "paella": {
+        "display_name": "Spanish Saffron Paella",
+        "cuisine": "Continental",
+        "category": "Main Course",
+        "default_portion_g": 320,
+        "per_100g": {"calories": 156.0, "protein": 9.8, "carbs": 19.0, "fat": 4.4, "fiber": 1.5},
+        "healthy_alternative": "Saffron rice cooked in seafood broth with shrimp, bell peppers, and green peas.",
+        "tags": ["High Protein", "Balanced"]
+    },
+    "french_toast": {
+        "display_name": "Classic French Toast",
+        "cuisine": "Western",
+        "category": "Bakery / Breakfast",
+        "default_portion_g": 160,
+        "per_100g": {"calories": 229.0, "protein": 7.8, "carbs": 28.5, "fat": 9.2, "fiber": 1.4},
+        "healthy_alternative": "Brioche or sourdough dipped in egg whites, cinnamon, and almond milk topped with fresh berries.",
+        "tags": ["Breakfast", "Vegetarian"]
+    },
+    "omelette": {
+        "display_name": "Vegetable & Cheese Omelette",
+        "cuisine": "Global",
+        "category": "Breakfast / Protein",
+        "default_portion_g": 160,
+        "per_100g": {"calories": 162.0, "protein": 11.5, "carbs": 2.4, "fat": 12.0, "fiber": 0.6},
+        "healthy_alternative": "Three-egg spinach, bell pepper, and mushroom omelette cooked with olive oil spray.",
+        "tags": ["High Protein", "Keto Friendly", "Low Carb"]
+    },
+    "donut": {
+        "display_name": "Glazed Ring Doughnut",
+        "cuisine": "Western",
+        "category": "Dessert",
+        "default_portion_g": 75,
+        "per_100g": {"calories": 421.0, "protein": 4.9, "carbs": 51.0, "fat": 22.0, "fiber": 1.5},
+        "healthy_alternative": "Baked protein oat ring doughnut with light dark chocolate glaze.",
+        "tags": ["High Sugar", "Treat", "Vegetarian"]
+    },
+    "cheesecake": {
+        "display_name": "New York Cheesecake",
+        "cuisine": "Western",
+        "category": "Dessert",
+        "default_portion_g": 130,
+        "per_100g": {"calories": 321.0, "protein": 5.5, "carbs": 25.5, "fat": 22.5, "fiber": 0.4},
+        "healthy_alternative": "Greek yogurt crustless baked cheesecake topped with fresh strawberry compote.",
+        "tags": ["Dessert", "High Fat", "Calcium Rich"]
+    },
+    "brownie": {
+        "display_name": "Chocolate Fudge Brownie",
+        "cuisine": "Western",
+        "category": "Dessert",
+        "default_portion_g": 85,
+        "per_100g": {"calories": 405.0, "protein": 4.8, "carbs": 50.0, "fat": 21.0, "fiber": 2.9},
+        "healthy_alternative": "Dark cocoa avocado or black-bean brownie sweetened with minimal raw honey.",
+        "tags": ["Dessert", "High Energy", "Vegetarian"]
     }
 }
 
@@ -963,6 +1207,17 @@ SERVING_ARCHETYPES = {
     "grilled_salmon": {"serving_type": "discrete", "unit_name": "fillet", "unit_weight_g": 200.0, "default_count": 1},
     "grilled_chicken": {"serving_type": "discrete", "unit_name": "breast", "unit_weight_g": 200.0, "default_count": 1},
     "chocolate_cake": {"serving_type": "discrete", "unit_name": "slice", "unit_weight_g": 110.0, "default_count": 1},
+    "tandoori_chicken": {"serving_type": "discrete", "unit_name": "piece", "unit_weight_g": 120.0, "default_count": 2},
+    "kachori": {"serving_type": "discrete", "unit_name": "piece", "unit_weight_g": 60.0, "default_count": 2},
+    "pakora": {"serving_type": "discrete", "unit_name": "piece", "unit_weight_g": 25.0, "default_count": 5},
+    "kulfi": {"serving_type": "discrete", "unit_name": "stick", "unit_weight_g": 85.0, "default_count": 1},
+    "falafel_wrap": {"serving_type": "discrete", "unit_name": "wrap", "unit_weight_g": 240.0, "default_count": 1},
+    "quesadilla": {"serving_type": "discrete", "unit_name": "wedge", "unit_weight_g": 100.0, "default_count": 2},
+    "french_toast": {"serving_type": "discrete", "unit_name": "slice", "unit_weight_g": 80.0, "default_count": 2},
+    "omelette": {"serving_type": "discrete", "unit_name": "omelette", "unit_weight_g": 160.0, "default_count": 1},
+    "donut": {"serving_type": "discrete", "unit_name": "donut", "unit_weight_g": 75.0, "default_count": 1},
+    "cheesecake": {"serving_type": "discrete", "unit_name": "slice", "unit_weight_g": 130.0, "default_count": 1},
+    "brownie": {"serving_type": "discrete", "unit_name": "piece", "unit_weight_g": 85.0, "default_count": 1},
 }
 
 
@@ -1044,7 +1299,7 @@ def generate_ann_training_dataset(num_samples: int = 5000, random_seed: int = 42
 
 import csv
 
-def generate_and_save_dataset_csv(csv_path: str, num_samples: int = 6000, random_seed: int = 42):
+def generate_and_save_dataset_csv(csv_path: str, num_samples: int = 10000, random_seed: int = 42):
     """
     Generates synthetic nutrition dataset and writes directly to CSV file.
     Does not require pandas to be installed.
@@ -1101,5 +1356,5 @@ if __name__ == "__main__":
     current_dir = os.path.dirname(os.path.abspath(__file__))
     data_dir = os.path.join(current_dir, "..", "data")
     csv_file = os.path.join(data_dir, "food_nutrition_dataset.csv")
-    generate_and_save_dataset_csv(csv_file, num_samples=6000)
+    generate_and_save_dataset_csv(csv_file, num_samples=10000)
 
