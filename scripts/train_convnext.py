@@ -212,7 +212,9 @@ def train(args):
     num_classes = len(class_names)
     print(f"Loaded Dataset -> Classes: {num_classes} | Train (Augmented): {len(train_ds):,} | Val: {len(val_ds):,} | Test: {len(test_ds):,}")
 
-    num_workers = args.workers if os.name != "nt" else min(args.workers, 4)
+    # On Windows, DataLoader multiprocessing uses 'spawn', duplicating PyTorch in RAM per worker.
+    # Defaulting to 0 workers on Windows prevents 90%+ RAM spikes while keeping GPU fed.
+    num_workers = args.workers if os.name != "nt" else 0
     pin_mem = (device.type == "cuda")
 
     train_loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=True, num_workers=num_workers, pin_memory=pin_mem)
