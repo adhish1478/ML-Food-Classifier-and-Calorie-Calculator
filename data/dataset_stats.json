@@ -1,10 +1,10 @@
 {
-  "num_classes": 32,
-  "raw_total_images": 784,
-  "raw_train_images": 577,
-  "augmented_train_images": 2955,
-  "val_images": 121,
-  "test_images": 86,
+  "num_classes": 100,
+  "raw_total_images": 2596,
+  "raw_train_images": 1898,
+  "augmented_train_images": 9490,
+  "val_images": 399,
+  "test_images": 299,
   "per_class": {
     "aloo_gobi": {
       "raw_train": 19,
@@ -151,52 +151,460 @@
       "test": 3
     },
     "dim_sum": {
-      "raw_train": 18,
-      "aug_train": 90,
+      "raw_train": 19,
+      "aug_train": 95,
       "val": 4,
-      "test": 2
+      "test": 3
     },
     "donut": {
-      "raw_train": 18,
-      "aug_train": 90,
+      "raw_train": 19,
+      "aug_train": 95,
       "val": 4,
-      "test": 2
+      "test": 3
     },
     "egg_curry": {
-      "raw_train": 14,
-      "aug_train": 75,
-      "val": 3,
-      "test": 2
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
     },
     "falafel_wrap": {
       "raw_train": 19,
       "aug_train": 95,
       "val": 4,
-      "test": 2
+      "test": 3
     },
     "fish_curry": {
-      "raw_train": 10,
-      "aug_train": 75,
-      "val": 2,
-      "test": 1
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
     },
     "french_fries": {
-      "raw_train": 18,
-      "aug_train": 90,
-      "val": 3,
-      "test": 2
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
     },
     "french_toast": {
-      "raw_train": 7,
-      "aug_train": 75,
-      "val": 2,
-      "test": 1
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
     },
     "fried_chicken": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "fried_rice": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "fruit_salad": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "gajar_halwa": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "greek_yogurt": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "green_salad": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "grilled_chicken": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "grilled_salmon": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "gulab_jamun": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "hakka_noodles": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "hot_dog": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "hummus_pita": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "hyderabadi_haleem": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "ice_cream": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "idli": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "jalebi": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "kachori": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "kadai_paneer": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "kheer": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "khichdi": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "kulfi": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "lasagna": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "lassi": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "macaroni_cheese": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "malai_kofta": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "manchurian": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "masala_dosa": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "medu_vada": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "momos": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "mutton_biryani": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "oatmeal": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "omelette": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "pad_thai": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "paella": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "pakora": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "palak_paneer": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "pancakes": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "paneer_butter_masala": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "paneer_paratha": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "pani_puri": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "pav_bhaji": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "pho": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "pizza": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "plain_dosa": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "poha": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "pongal": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "poori_bhaji": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "quesadilla": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "rajma_chawal": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "ramen": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "rasgulla": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "risotto": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "roti_naan": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "sabudana_khichdi": {
       "raw_train": 17,
       "aug_train": 85,
       "val": 3,
       "test": 2
+    },
+    "samosa": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "sandwich": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "scrambled_eggs": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "spaghetti_bolognese": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "spring_rolls": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "steak": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "sushi": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "tacos": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "tandoori_chicken": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "upma": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "uttapam": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "vada_pav": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "veg_biryani": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "vegetable_curry": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
+    },
+    "waffles": {
+      "raw_train": 19,
+      "aug_train": 95,
+      "val": 4,
+      "test": 3
     }
   }
 }
