@@ -1,0 +1,785 @@
+filepath,class_key,class_idx,display_name,cuisine,width,height
+data/food_images_raw/aloo_gobi/aloo_gobi_001.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,256
+data/food_images_raw/aloo_gobi/aloo_gobi_002.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,384
+data/food_images_raw/aloo_gobi/aloo_gobi_003.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,256
+data/food_images_raw/aloo_gobi/aloo_gobi_004.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,256
+data/food_images_raw/aloo_gobi/aloo_gobi_005.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,356,384
+data/food_images_raw/aloo_gobi/aloo_gobi_006.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,256
+data/food_images_raw/aloo_gobi/aloo_gobi_007.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,384
+data/food_images_raw/aloo_gobi/aloo_gobi_008.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,256,384
+data/food_images_raw/aloo_gobi/aloo_gobi_009.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,300
+data/food_images_raw/aloo_gobi/aloo_gobi_010.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,288
+data/food_images_raw/aloo_gobi/aloo_gobi_011.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,384
+data/food_images_raw/aloo_gobi/aloo_gobi_012.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,384
+data/food_images_raw/aloo_gobi/aloo_gobi_013.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,257
+data/food_images_raw/aloo_gobi/aloo_gobi_014.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,255
+data/food_images_raw/aloo_gobi/aloo_gobi_015.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,256
+data/food_images_raw/aloo_gobi/aloo_gobi_016.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,256
+data/food_images_raw/aloo_gobi/aloo_gobi_017.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,384
+data/food_images_raw/aloo_gobi/aloo_gobi_018.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,288,384
+data/food_images_raw/aloo_gobi/aloo_gobi_019.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,288
+data/food_images_raw/aloo_gobi/aloo_gobi_020.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,288,384
+data/food_images_raw/aloo_gobi/aloo_gobi_021.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,288
+data/food_images_raw/aloo_gobi/aloo_gobi_022.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,288
+data/food_images_raw/aloo_gobi/aloo_gobi_023.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,256
+data/food_images_raw/aloo_gobi/aloo_gobi_024.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,260
+data/food_images_raw/aloo_gobi/aloo_gobi_025.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,288
+data/food_images_raw/aloo_gobi/aloo_gobi_026.jpg,aloo_gobi,0,Aloo Gobi Masala,North Indian,384,294
+data/food_images_raw/aloo_paratha/aloo_paratha_001.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,288,384
+data/food_images_raw/aloo_paratha/aloo_paratha_002.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,327
+data/food_images_raw/aloo_paratha/aloo_paratha_003.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,313
+data/food_images_raw/aloo_paratha/aloo_paratha_004.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,288
+data/food_images_raw/aloo_paratha/aloo_paratha_005.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,216
+data/food_images_raw/aloo_paratha/aloo_paratha_006.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,384
+data/food_images_raw/aloo_paratha/aloo_paratha_007.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,384
+data/food_images_raw/aloo_paratha/aloo_paratha_008.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,336,384
+data/food_images_raw/aloo_paratha/aloo_paratha_009.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,288
+data/food_images_raw/aloo_paratha/aloo_paratha_010.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,289
+data/food_images_raw/aloo_paratha/aloo_paratha_011.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,254
+data/food_images_raw/aloo_paratha/aloo_paratha_012.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,364,384
+data/food_images_raw/aloo_paratha/aloo_paratha_013.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,288
+data/food_images_raw/aloo_paratha/aloo_paratha_014.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,288
+data/food_images_raw/aloo_paratha/aloo_paratha_015.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,229
+data/food_images_raw/aloo_paratha/aloo_paratha_016.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,256
+data/food_images_raw/aloo_paratha/aloo_paratha_017.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,216,384
+data/food_images_raw/aloo_paratha/aloo_paratha_018.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,288
+data/food_images_raw/aloo_paratha/aloo_paratha_019.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,256
+data/food_images_raw/aloo_paratha/aloo_paratha_020.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,295
+data/food_images_raw/aloo_paratha/aloo_paratha_021.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,216,384
+data/food_images_raw/aloo_paratha/aloo_paratha_022.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,275
+data/food_images_raw/aloo_paratha/aloo_paratha_023.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,288,384
+data/food_images_raw/aloo_paratha/aloo_paratha_024.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,288
+data/food_images_raw/aloo_paratha/aloo_paratha_025.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,384
+data/food_images_raw/aloo_paratha/aloo_paratha_026.jpg,aloo_paratha,1,Aloo Paratha with Butter,North Indian,384,313
+data/food_images_raw/avocado_toast/avocado_toast_001.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,384
+data/food_images_raw/avocado_toast/avocado_toast_002.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,288
+data/food_images_raw/avocado_toast/avocado_toast_003.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,384
+data/food_images_raw/avocado_toast/avocado_toast_004.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,288
+data/food_images_raw/avocado_toast/avocado_toast_005.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,288
+data/food_images_raw/avocado_toast/avocado_toast_006.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,289
+data/food_images_raw/avocado_toast/avocado_toast_007.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,288,384
+data/food_images_raw/avocado_toast/avocado_toast_008.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,286
+data/food_images_raw/avocado_toast/avocado_toast_009.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,384
+data/food_images_raw/avocado_toast/avocado_toast_010.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,289
+data/food_images_raw/avocado_toast/avocado_toast_011.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,289
+data/food_images_raw/avocado_toast/avocado_toast_012.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,288
+data/food_images_raw/avocado_toast/avocado_toast_013.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,288,384
+data/food_images_raw/avocado_toast/avocado_toast_014.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,257
+data/food_images_raw/avocado_toast/avocado_toast_015.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,216,384
+data/food_images_raw/avocado_toast/avocado_toast_016.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,288,384
+data/food_images_raw/avocado_toast/avocado_toast_017.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,195,384
+data/food_images_raw/avocado_toast/avocado_toast_018.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,249
+data/food_images_raw/avocado_toast/avocado_toast_019.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,384
+data/food_images_raw/avocado_toast/avocado_toast_020.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,256
+data/food_images_raw/avocado_toast/avocado_toast_021.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,256
+data/food_images_raw/avocado_toast/avocado_toast_022.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,288
+data/food_images_raw/avocado_toast/avocado_toast_023.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,289
+data/food_images_raw/avocado_toast/avocado_toast_024.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,289
+data/food_images_raw/avocado_toast/avocado_toast_025.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,246
+data/food_images_raw/avocado_toast/avocado_toast_026.jpg,avocado_toast,2,Avocado Toast on Sourdough,Continental,384,288
+data/food_images_raw/baingan_bharta/baingan_bharta_001.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,263
+data/food_images_raw/baingan_bharta/baingan_bharta_002.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,217
+data/food_images_raw/baingan_bharta/baingan_bharta_003.jpg,baingan_bharta,3,Baingan Bharta,North Indian,288,384
+data/food_images_raw/baingan_bharta/baingan_bharta_004.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,288
+data/food_images_raw/baingan_bharta/baingan_bharta_005.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,256
+data/food_images_raw/baingan_bharta/baingan_bharta_006.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,288
+data/food_images_raw/baingan_bharta/baingan_bharta_007.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,248
+data/food_images_raw/baingan_bharta/baingan_bharta_008.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,367
+data/food_images_raw/baingan_bharta/baingan_bharta_009.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,216
+data/food_images_raw/baingan_bharta/baingan_bharta_010.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,296
+data/food_images_raw/baingan_bharta/baingan_bharta_011.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,288
+data/food_images_raw/baingan_bharta/baingan_bharta_012.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,384
+data/food_images_raw/baingan_bharta/baingan_bharta_013.jpg,baingan_bharta,3,Baingan Bharta,North Indian,256,384
+data/food_images_raw/baingan_bharta/baingan_bharta_014.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,244
+data/food_images_raw/baingan_bharta/baingan_bharta_015.jpg,baingan_bharta,3,Baingan Bharta,North Indian,173,384
+data/food_images_raw/baingan_bharta/baingan_bharta_016.jpg,baingan_bharta,3,Baingan Bharta,North Indian,288,384
+data/food_images_raw/baingan_bharta/baingan_bharta_017.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,288
+data/food_images_raw/baingan_bharta/baingan_bharta_018.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,256
+data/food_images_raw/baingan_bharta/baingan_bharta_019.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,288
+data/food_images_raw/baingan_bharta/baingan_bharta_020.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,272
+data/food_images_raw/baingan_bharta/baingan_bharta_021.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,292
+data/food_images_raw/baingan_bharta/baingan_bharta_022.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,236
+data/food_images_raw/baingan_bharta/baingan_bharta_023.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,256
+data/food_images_raw/baingan_bharta/baingan_bharta_024.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,288
+data/food_images_raw/baingan_bharta/baingan_bharta_025.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,288
+data/food_images_raw/baingan_bharta/baingan_bharta_026.jpg,baingan_bharta,3,Baingan Bharta,North Indian,384,216
+data/food_images_raw/bhel_puri/bhel_puri_001.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,288
+data/food_images_raw/bhel_puri/bhel_puri_002.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),187,384
+data/food_images_raw/bhel_puri/bhel_puri_003.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,177
+data/food_images_raw/bhel_puri/bhel_puri_004.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,216
+data/food_images_raw/bhel_puri/bhel_puri_005.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,288
+data/food_images_raw/bhel_puri/bhel_puri_006.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,256
+data/food_images_raw/bhel_puri/bhel_puri_007.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,359
+data/food_images_raw/bhel_puri/bhel_puri_008.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,288
+data/food_images_raw/bhel_puri/bhel_puri_009.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),284,384
+data/food_images_raw/bhel_puri/bhel_puri_010.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,288
+data/food_images_raw/bhel_puri/bhel_puri_011.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),324,384
+data/food_images_raw/bhel_puri/bhel_puri_012.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,288
+data/food_images_raw/bhel_puri/bhel_puri_013.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,256
+data/food_images_raw/bhel_puri/bhel_puri_014.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),288,384
+data/food_images_raw/bhel_puri/bhel_puri_015.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,217
+data/food_images_raw/bhel_puri/bhel_puri_016.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,255
+data/food_images_raw/bhel_puri/bhel_puri_017.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,289
+data/food_images_raw/bhel_puri/bhel_puri_018.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,289
+data/food_images_raw/bhel_puri/bhel_puri_019.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,275
+data/food_images_raw/bhel_puri/bhel_puri_020.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,384
+data/food_images_raw/bhel_puri/bhel_puri_021.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),322,384
+data/food_images_raw/bhel_puri/bhel_puri_022.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),288,384
+data/food_images_raw/bhel_puri/bhel_puri_023.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),288,384
+data/food_images_raw/bhel_puri/bhel_puri_024.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,215
+data/food_images_raw/bhel_puri/bhel_puri_025.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,218
+data/food_images_raw/bhel_puri/bhel_puri_026.jpg,bhel_puri,4,Bhel Puri / Chaat,Indian (Street Food),384,288
+data/food_images_raw/bibimbap/bibimbap_001.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,288
+data/food_images_raw/bibimbap/bibimbap_002.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,288,384
+data/food_images_raw/bibimbap/bibimbap_003.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,216,384
+data/food_images_raw/bibimbap/bibimbap_004.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,288
+data/food_images_raw/bibimbap/bibimbap_005.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,288
+data/food_images_raw/bibimbap/bibimbap_006.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,339
+data/food_images_raw/bibimbap/bibimbap_007.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,216
+data/food_images_raw/bibimbap/bibimbap_008.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,316
+data/food_images_raw/bibimbap/bibimbap_009.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,256
+data/food_images_raw/bibimbap/bibimbap_010.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,288
+data/food_images_raw/bibimbap/bibimbap_011.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,256
+data/food_images_raw/bibimbap/bibimbap_012.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,256
+data/food_images_raw/bibimbap/bibimbap_013.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,288
+data/food_images_raw/bibimbap/bibimbap_014.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,288
+data/food_images_raw/bibimbap/bibimbap_015.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,256
+data/food_images_raw/bibimbap/bibimbap_016.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,200,142
+data/food_images_raw/bibimbap/bibimbap_017.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,288
+data/food_images_raw/bibimbap/bibimbap_018.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,288
+data/food_images_raw/bibimbap/bibimbap_019.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,256
+data/food_images_raw/bibimbap/bibimbap_020.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,288
+data/food_images_raw/bibimbap/bibimbap_021.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,215
+data/food_images_raw/bibimbap/bibimbap_022.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,288
+data/food_images_raw/bibimbap/bibimbap_023.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,288,384
+data/food_images_raw/bibimbap/bibimbap_024.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,288,384
+data/food_images_raw/bibimbap/bibimbap_025.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,288
+data/food_images_raw/bibimbap/bibimbap_026.jpg,bibimbap,5,Korean Bibimbap Bowl,Asian,384,257
+data/food_images_raw/boiled_eggs/boiled_eggs_001.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,384,283
+data/food_images_raw/boiled_eggs/boiled_eggs_002.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,384,288
+data/food_images_raw/boiled_eggs/boiled_eggs_003.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,288,384
+data/food_images_raw/boiled_eggs/boiled_eggs_004.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,384,288
+data/food_images_raw/boiled_eggs/boiled_eggs_005.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,288,384
+data/food_images_raw/boiled_eggs/boiled_eggs_006.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,288,384
+data/food_images_raw/boiled_eggs/boiled_eggs_007.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,294,384
+data/food_images_raw/boiled_eggs/boiled_eggs_008.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,384,384
+data/food_images_raw/boiled_eggs/boiled_eggs_009.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,288,384
+data/food_images_raw/boiled_eggs/boiled_eggs_010.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,384,186
+data/food_images_raw/boiled_eggs/boiled_eggs_011.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,384,384
+data/food_images_raw/boiled_eggs/boiled_eggs_012.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,292,384
+data/food_images_raw/boiled_eggs/boiled_eggs_013.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,216,384
+data/food_images_raw/boiled_eggs/boiled_eggs_014.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,287,384
+data/food_images_raw/boiled_eggs/boiled_eggs_015.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,384,187
+data/food_images_raw/boiled_eggs/boiled_eggs_016.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,288,384
+data/food_images_raw/boiled_eggs/boiled_eggs_017.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,384,288
+data/food_images_raw/boiled_eggs/boiled_eggs_018.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,288,384
+data/food_images_raw/boiled_eggs/boiled_eggs_019.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,384,288
+data/food_images_raw/boiled_eggs/boiled_eggs_020.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,384,384
+data/food_images_raw/boiled_eggs/boiled_eggs_021.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,288,384
+data/food_images_raw/boiled_eggs/boiled_eggs_022.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,216,384
+data/food_images_raw/boiled_eggs/boiled_eggs_023.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,333,384
+data/food_images_raw/boiled_eggs/boiled_eggs_024.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,288,384
+data/food_images_raw/boiled_eggs/boiled_eggs_025.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,256,384
+data/food_images_raw/boiled_eggs/boiled_eggs_026.jpg,boiled_eggs,6,Boiled Eggs (2 Large),Global,288,384
+data/food_images_raw/brownie/brownie_001.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,288
+data/food_images_raw/brownie/brownie_002.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,256
+data/food_images_raw/brownie/brownie_003.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,288
+data/food_images_raw/brownie/brownie_004.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,288
+data/food_images_raw/brownie/brownie_005.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,313
+data/food_images_raw/brownie/brownie_006.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,288
+data/food_images_raw/brownie/brownie_007.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,256
+data/food_images_raw/brownie/brownie_008.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,293
+data/food_images_raw/brownie/brownie_009.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,255
+data/food_images_raw/brownie/brownie_010.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,256
+data/food_images_raw/brownie/brownie_011.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,288
+data/food_images_raw/brownie/brownie_012.jpg,brownie,7,Chocolate Fudge Brownie,Western,173,384
+data/food_images_raw/brownie/brownie_013.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,288
+data/food_images_raw/brownie/brownie_014.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,288
+data/food_images_raw/brownie/brownie_015.jpg,brownie,7,Chocolate Fudge Brownie,Western,289,384
+data/food_images_raw/brownie/brownie_016.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,322
+data/food_images_raw/brownie/brownie_017.jpg,brownie,7,Chocolate Fudge Brownie,Western,187,384
+data/food_images_raw/brownie/brownie_018.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,288
+data/food_images_raw/brownie/brownie_019.jpg,brownie,7,Chocolate Fudge Brownie,Western,289,384
+data/food_images_raw/brownie/brownie_020.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,363
+data/food_images_raw/brownie/brownie_021.jpg,brownie,7,Chocolate Fudge Brownie,Western,359,384
+data/food_images_raw/brownie/brownie_022.jpg,brownie,7,Chocolate Fudge Brownie,Western,288,384
+data/food_images_raw/brownie/brownie_023.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,288
+data/food_images_raw/brownie/brownie_024.jpg,brownie,7,Chocolate Fudge Brownie,Western,287,384
+data/food_images_raw/brownie/brownie_025.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,288
+data/food_images_raw/brownie/brownie_026.jpg,brownie,7,Chocolate Fudge Brownie,Western,384,382
+data/food_images_raw/burger/burger_001.jpg,burger,8,Cheeseburger,American,384,384
+data/food_images_raw/burger/burger_002.jpg,burger,8,Cheeseburger,American,289,384
+data/food_images_raw/burger/burger_003.jpg,burger,8,Cheeseburger,American,384,256
+data/food_images_raw/burger/burger_004.jpg,burger,8,Cheeseburger,American,384,256
+data/food_images_raw/burger/burger_005.jpg,burger,8,Cheeseburger,American,384,276
+data/food_images_raw/burger/burger_006.jpg,burger,8,Cheeseburger,American,384,288
+data/food_images_raw/burger/burger_007.jpg,burger,8,Cheeseburger,American,384,288
+data/food_images_raw/burger/burger_008.jpg,burger,8,Cheeseburger,American,384,288
+data/food_images_raw/burger/burger_009.jpg,burger,8,Cheeseburger,American,384,288
+data/food_images_raw/burger/burger_010.jpg,burger,8,Cheeseburger,American,384,288
+data/food_images_raw/burger/burger_011.jpg,burger,8,Cheeseburger,American,384,288
+data/food_images_raw/burger/burger_012.jpg,burger,8,Cheeseburger,American,323,384
+data/food_images_raw/burger/burger_013.jpg,burger,8,Cheeseburger,American,288,384
+data/food_images_raw/burger/burger_014.jpg,burger,8,Cheeseburger,American,384,288
+data/food_images_raw/burger/burger_015.jpg,burger,8,Cheeseburger,American,384,288
+data/food_images_raw/burger/burger_016.jpg,burger,8,Cheeseburger,American,384,256
+data/food_images_raw/burger/burger_017.jpg,burger,8,Cheeseburger,American,384,288
+data/food_images_raw/burger/burger_018.jpg,burger,8,Cheeseburger,American,384,237
+data/food_images_raw/burger/burger_019.jpg,burger,8,Cheeseburger,American,384,255
+data/food_images_raw/burger/burger_020.jpg,burger,8,Cheeseburger,American,288,384
+data/food_images_raw/burger/burger_021.jpg,burger,8,Cheeseburger,American,384,288
+data/food_images_raw/burger/burger_022.jpg,burger,8,Cheeseburger,American,289,384
+data/food_images_raw/burger/burger_023.jpg,burger,8,Cheeseburger,American,384,384
+data/food_images_raw/burger/burger_024.jpg,burger,8,Cheeseburger,American,384,289
+data/food_images_raw/burger/burger_025.jpg,burger,8,Cheeseburger,American,384,256
+data/food_images_raw/burger/burger_026.jpg,burger,8,Cheeseburger,American,216,384
+data/food_images_raw/burrito_bowl/burrito_bowl_001.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/burrito_bowl/burrito_bowl_002.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/burrito_bowl/burrito_bowl_003.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/burrito_bowl/burrito_bowl_004.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/burrito_bowl/burrito_bowl_005.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/burrito_bowl/burrito_bowl_006.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,194
+data/food_images_raw/burrito_bowl/burrito_bowl_007.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/burrito_bowl/burrito_bowl_008.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/burrito_bowl/burrito_bowl_009.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,277
+data/food_images_raw/burrito_bowl/burrito_bowl_010.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,201
+data/food_images_raw/burrito_bowl/burrito_bowl_011.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,216
+data/food_images_raw/burrito_bowl/burrito_bowl_012.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,216
+data/food_images_raw/burrito_bowl/burrito_bowl_013.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,216
+data/food_images_raw/burrito_bowl/burrito_bowl_014.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,173
+data/food_images_raw/burrito_bowl/burrito_bowl_015.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,257
+data/food_images_raw/burrito_bowl/burrito_bowl_016.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,384
+data/food_images_raw/burrito_bowl/burrito_bowl_017.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/burrito_bowl/burrito_bowl_018.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,236,384
+data/food_images_raw/burrito_bowl/burrito_bowl_019.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/burrito_bowl/burrito_bowl_020.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/burrito_bowl/burrito_bowl_021.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/burrito_bowl/burrito_bowl_022.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,307
+data/food_images_raw/burrito_bowl/burrito_bowl_023.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,255
+data/food_images_raw/burrito_bowl/burrito_bowl_024.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,251,384
+data/food_images_raw/burrito_bowl/burrito_bowl_025.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,254,384
+data/food_images_raw/burrito_bowl/burrito_bowl_026.jpg,burrito_bowl,9,Mexican Burrito Bowl,Mexican,384,288
+data/food_images_raw/butter_chicken/butter_chicken_001.jpg,butter_chicken,10,Butter Chicken,North Indian,384,255
+data/food_images_raw/butter_chicken/butter_chicken_002.jpg,butter_chicken,10,Butter Chicken,North Indian,384,288
+data/food_images_raw/butter_chicken/butter_chicken_003.jpg,butter_chicken,10,Butter Chicken,North Indian,288,384
+data/food_images_raw/butter_chicken/butter_chicken_004.jpg,butter_chicken,10,Butter Chicken,North Indian,384,288
+data/food_images_raw/butter_chicken/butter_chicken_005.jpg,butter_chicken,10,Butter Chicken,North Indian,384,288
+data/food_images_raw/butter_chicken/butter_chicken_006.jpg,butter_chicken,10,Butter Chicken,North Indian,384,384
+data/food_images_raw/butter_chicken/butter_chicken_007.jpg,butter_chicken,10,Butter Chicken,North Indian,384,250
+data/food_images_raw/butter_chicken/butter_chicken_008.jpg,butter_chicken,10,Butter Chicken,North Indian,384,257
+data/food_images_raw/butter_chicken/butter_chicken_009.jpg,butter_chicken,10,Butter Chicken,North Indian,384,288
+data/food_images_raw/butter_chicken/butter_chicken_010.jpg,butter_chicken,10,Butter Chicken,North Indian,288,384
+data/food_images_raw/butter_chicken/butter_chicken_011.jpg,butter_chicken,10,Butter Chicken,North Indian,384,256
+data/food_images_raw/butter_chicken/butter_chicken_012.jpg,butter_chicken,10,Butter Chicken,North Indian,384,216
+data/food_images_raw/butter_chicken/butter_chicken_013.jpg,butter_chicken,10,Butter Chicken,North Indian,384,199
+data/food_images_raw/butter_chicken/butter_chicken_014.jpg,butter_chicken,10,Butter Chicken,North Indian,384,256
+data/food_images_raw/butter_chicken/butter_chicken_015.jpg,butter_chicken,10,Butter Chicken,North Indian,384,293
+data/food_images_raw/butter_chicken/butter_chicken_016.jpg,butter_chicken,10,Butter Chicken,North Indian,384,257
+data/food_images_raw/butter_chicken/butter_chicken_017.jpg,butter_chicken,10,Butter Chicken,North Indian,384,210
+data/food_images_raw/butter_chicken/butter_chicken_018.jpg,butter_chicken,10,Butter Chicken,North Indian,384,256
+data/food_images_raw/butter_chicken/butter_chicken_019.jpg,butter_chicken,10,Butter Chicken,North Indian,384,287
+data/food_images_raw/butter_chicken/butter_chicken_020.jpg,butter_chicken,10,Butter Chicken,North Indian,384,288
+data/food_images_raw/butter_chicken/butter_chicken_021.jpg,butter_chicken,10,Butter Chicken,North Indian,384,360
+data/food_images_raw/butter_chicken/butter_chicken_022.jpg,butter_chicken,10,Butter Chicken,North Indian,384,216
+data/food_images_raw/butter_chicken/butter_chicken_023.jpg,butter_chicken,10,Butter Chicken,North Indian,384,367
+data/food_images_raw/butter_chicken/butter_chicken_024.jpg,butter_chicken,10,Butter Chicken,North Indian,384,288
+data/food_images_raw/butter_chicken/butter_chicken_025.jpg,butter_chicken,10,Butter Chicken,North Indian,384,288
+data/food_images_raw/butter_chicken/butter_chicken_026.jpg,butter_chicken,10,Butter Chicken,North Indian,384,293
+data/food_images_raw/caesar_salad/caesar_salad_001.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,288
+data/food_images_raw/caesar_salad/caesar_salad_002.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,242
+data/food_images_raw/caesar_salad/caesar_salad_003.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,384
+data/food_images_raw/caesar_salad/caesar_salad_004.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,256
+data/food_images_raw/caesar_salad/caesar_salad_005.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,289
+data/food_images_raw/caesar_salad/caesar_salad_006.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,289
+data/food_images_raw/caesar_salad/caesar_salad_007.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,289
+data/food_images_raw/caesar_salad/caesar_salad_008.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,288
+data/food_images_raw/caesar_salad/caesar_salad_009.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,288
+data/food_images_raw/caesar_salad/caesar_salad_010.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,319,384
+data/food_images_raw/caesar_salad/caesar_salad_011.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,384
+data/food_images_raw/caesar_salad/caesar_salad_012.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,256
+data/food_images_raw/caesar_salad/caesar_salad_013.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,384
+data/food_images_raw/caesar_salad/caesar_salad_014.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,384
+data/food_images_raw/caesar_salad/caesar_salad_015.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,256
+data/food_images_raw/caesar_salad/caesar_salad_016.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,288
+data/food_images_raw/caesar_salad/caesar_salad_017.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,288
+data/food_images_raw/caesar_salad/caesar_salad_018.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,256
+data/food_images_raw/caesar_salad/caesar_salad_019.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,288
+data/food_images_raw/caesar_salad/caesar_salad_020.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,256
+data/food_images_raw/caesar_salad/caesar_salad_021.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,288
+data/food_images_raw/caesar_salad/caesar_salad_022.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,287,384
+data/food_images_raw/caesar_salad/caesar_salad_023.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,288
+data/food_images_raw/caesar_salad/caesar_salad_024.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,288
+data/food_images_raw/caesar_salad/caesar_salad_025.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,384,288
+data/food_images_raw/caesar_salad/caesar_salad_026.jpg,caesar_salad,11,Chicken Caesar Salad,Continental,288,384
+data/food_images_raw/chai/chai_001.jpg,chai,12,Masala Chai / Milk Tea,Indian,288,384
+data/food_images_raw/chai/chai_002.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,288
+data/food_images_raw/chai/chai_003.jpg,chai,12,Masala Chai / Milk Tea,Indian,237,384
+data/food_images_raw/chai/chai_004.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,255
+data/food_images_raw/chai/chai_005.jpg,chai,12,Masala Chai / Milk Tea,Indian,288,384
+data/food_images_raw/chai/chai_006.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,288
+data/food_images_raw/chai/chai_007.jpg,chai,12,Masala Chai / Milk Tea,Indian,288,384
+data/food_images_raw/chai/chai_008.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,289
+data/food_images_raw/chai/chai_009.jpg,chai,12,Masala Chai / Milk Tea,Indian,289,384
+data/food_images_raw/chai/chai_010.jpg,chai,12,Masala Chai / Milk Tea,Indian,288,384
+data/food_images_raw/chai/chai_011.jpg,chai,12,Masala Chai / Milk Tea,Indian,289,384
+data/food_images_raw/chai/chai_012.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,289
+data/food_images_raw/chai/chai_013.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,289
+data/food_images_raw/chai/chai_014.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,289
+data/food_images_raw/chai/chai_015.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,289
+data/food_images_raw/chai/chai_016.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,289
+data/food_images_raw/chai/chai_017.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,289
+data/food_images_raw/chai/chai_018.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,289
+data/food_images_raw/chai/chai_019.jpg,chai,12,Masala Chai / Milk Tea,Indian,255,384
+data/food_images_raw/chai/chai_020.jpg,chai,12,Masala Chai / Milk Tea,Indian,288,384
+data/food_images_raw/chai/chai_021.jpg,chai,12,Masala Chai / Milk Tea,Indian,288,384
+data/food_images_raw/chai/chai_022.jpg,chai,12,Masala Chai / Milk Tea,Indian,288,384
+data/food_images_raw/chai/chai_023.jpg,chai,12,Masala Chai / Milk Tea,Indian,288,384
+data/food_images_raw/chai/chai_024.jpg,chai,12,Masala Chai / Milk Tea,Indian,384,179
+data/food_images_raw/chai/chai_025.jpg,chai,12,Masala Chai / Milk Tea,Indian,298,384
+data/food_images_raw/chai/chai_026.jpg,chai,12,Masala Chai / Milk Tea,Indian,256,384
+data/food_images_raw/chana_masala/chana_masala_001.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/chana_masala/chana_masala_002.jpg,chana_masala,13,Chana Masala,North Indian,288,384
+data/food_images_raw/chana_masala/chana_masala_003.jpg,chana_masala,13,Chana Masala,North Indian,288,384
+data/food_images_raw/chana_masala/chana_masala_004.jpg,chana_masala,13,Chana Masala,North Indian,288,384
+data/food_images_raw/chana_masala/chana_masala_005.jpg,chana_masala,13,Chana Masala,North Indian,288,384
+data/food_images_raw/chana_masala/chana_masala_006.jpg,chana_masala,13,Chana Masala,North Indian,288,384
+data/food_images_raw/chana_masala/chana_masala_007.jpg,chana_masala,13,Chana Masala,North Indian,384,224
+data/food_images_raw/chana_masala/chana_masala_008.jpg,chana_masala,13,Chana Masala,North Indian,384,256
+data/food_images_raw/chana_masala/chana_masala_009.jpg,chana_masala,13,Chana Masala,North Indian,384,256
+data/food_images_raw/chana_masala/chana_masala_010.jpg,chana_masala,13,Chana Masala,North Indian,384,384
+data/food_images_raw/chana_masala/chana_masala_011.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/chana_masala/chana_masala_012.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/chana_masala/chana_masala_013.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/chana_masala/chana_masala_014.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/chana_masala/chana_masala_015.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/chana_masala/chana_masala_016.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/chana_masala/chana_masala_017.jpg,chana_masala,13,Chana Masala,North Indian,384,384
+data/food_images_raw/chana_masala/chana_masala_018.jpg,chana_masala,13,Chana Masala,North Indian,376,384
+data/food_images_raw/chana_masala/chana_masala_019.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/chana_masala/chana_masala_020.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/chana_masala/chana_masala_021.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/chana_masala/chana_masala_022.jpg,chana_masala,13,Chana Masala,North Indian,288,384
+data/food_images_raw/chana_masala/chana_masala_023.jpg,chana_masala,13,Chana Masala,North Indian,384,254
+data/food_images_raw/chana_masala/chana_masala_024.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/chana_masala/chana_masala_025.jpg,chana_masala,13,Chana Masala,North Indian,288,384
+data/food_images_raw/chana_masala/chana_masala_026.jpg,chana_masala,13,Chana Masala,North Indian,384,288
+data/food_images_raw/cheesecake/cheesecake_001.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_002.jpg,cheesecake,14,New York Cheesecake,Western,384,257
+data/food_images_raw/cheesecake/cheesecake_003.jpg,cheesecake,14,New York Cheesecake,Western,384,384
+data/food_images_raw/cheesecake/cheesecake_004.jpg,cheesecake,14,New York Cheesecake,Western,384,307
+data/food_images_raw/cheesecake/cheesecake_005.jpg,cheesecake,14,New York Cheesecake,Western,384,296
+data/food_images_raw/cheesecake/cheesecake_006.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_007.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_008.jpg,cheesecake,14,New York Cheesecake,Western,384,303
+data/food_images_raw/cheesecake/cheesecake_009.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_010.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_011.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_012.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_013.jpg,cheesecake,14,New York Cheesecake,Western,288,384
+data/food_images_raw/cheesecake/cheesecake_014.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_015.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_016.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_017.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_018.jpg,cheesecake,14,New York Cheesecake,Western,384,384
+data/food_images_raw/cheesecake/cheesecake_019.jpg,cheesecake,14,New York Cheesecake,Western,300,350
+data/food_images_raw/cheesecake/cheesecake_020.jpg,cheesecake,14,New York Cheesecake,Western,257,384
+data/food_images_raw/cheesecake/cheesecake_021.jpg,cheesecake,14,New York Cheesecake,Western,384,257
+data/food_images_raw/cheesecake/cheesecake_022.jpg,cheesecake,14,New York Cheesecake,Western,384,223
+data/food_images_raw/cheesecake/cheesecake_023.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_024.jpg,cheesecake,14,New York Cheesecake,Western,384,208
+data/food_images_raw/cheesecake/cheesecake_025.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/cheesecake/cheesecake_026.jpg,cheesecake,14,New York Cheesecake,Western,384,288
+data/food_images_raw/chicken_biryani/chicken_biryani_001.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,286
+data/food_images_raw/chicken_biryani/chicken_biryani_002.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,255
+data/food_images_raw/chicken_biryani/chicken_biryani_003.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,315
+data/food_images_raw/chicken_biryani/chicken_biryani_004.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,230
+data/food_images_raw/chicken_biryani/chicken_biryani_005.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,288
+data/food_images_raw/chicken_biryani/chicken_biryani_006.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,288
+data/food_images_raw/chicken_biryani/chicken_biryani_007.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,255
+data/food_images_raw/chicken_biryani/chicken_biryani_008.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,288
+data/food_images_raw/chicken_biryani/chicken_biryani_009.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,288
+data/food_images_raw/chicken_biryani/chicken_biryani_010.jpg,chicken_biryani,15,Chicken Biryani,Indian,288,384
+data/food_images_raw/chicken_biryani/chicken_biryani_011.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,288
+data/food_images_raw/chicken_biryani/chicken_biryani_012.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,254
+data/food_images_raw/chicken_biryani/chicken_biryani_013.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,288
+data/food_images_raw/chicken_biryani/chicken_biryani_014.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,288
+data/food_images_raw/chicken_biryani/chicken_biryani_015.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,254
+data/food_images_raw/chicken_biryani/chicken_biryani_016.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,288
+data/food_images_raw/chicken_biryani/chicken_biryani_017.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,256
+data/food_images_raw/chicken_biryani/chicken_biryani_018.jpg,chicken_biryani,15,Chicken Biryani,Indian,288,384
+data/food_images_raw/chicken_biryani/chicken_biryani_019.jpg,chicken_biryani,15,Chicken Biryani,Indian,216,384
+data/food_images_raw/chicken_biryani/chicken_biryani_020.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,288
+data/food_images_raw/chicken_biryani/chicken_biryani_021.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,307
+data/food_images_raw/chicken_biryani/chicken_biryani_022.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,216
+data/food_images_raw/chicken_biryani/chicken_biryani_023.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,216
+data/food_images_raw/chicken_biryani/chicken_biryani_024.jpg,chicken_biryani,15,Chicken Biryani,Indian,288,384
+data/food_images_raw/chicken_biryani/chicken_biryani_025.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,288
+data/food_images_raw/chicken_biryani/chicken_biryani_026.jpg,chicken_biryani,15,Chicken Biryani,Indian,384,256
+data/food_images_raw/chicken_tikka/chicken_tikka_001.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,256
+data/food_images_raw/chicken_tikka/chicken_tikka_002.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,302,384
+data/food_images_raw/chicken_tikka/chicken_tikka_003.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,288,384
+data/food_images_raw/chicken_tikka/chicken_tikka_004.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,256,384
+data/food_images_raw/chicken_tikka/chicken_tikka_005.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,270
+data/food_images_raw/chicken_tikka/chicken_tikka_006.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,288,384
+data/food_images_raw/chicken_tikka/chicken_tikka_007.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,231
+data/food_images_raw/chicken_tikka/chicken_tikka_008.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,384
+data/food_images_raw/chicken_tikka/chicken_tikka_009.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,355
+data/food_images_raw/chicken_tikka/chicken_tikka_010.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,288
+data/food_images_raw/chicken_tikka/chicken_tikka_011.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,288
+data/food_images_raw/chicken_tikka/chicken_tikka_012.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,267
+data/food_images_raw/chicken_tikka/chicken_tikka_013.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,216
+data/food_images_raw/chicken_tikka/chicken_tikka_014.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,216
+data/food_images_raw/chicken_tikka/chicken_tikka_015.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,254
+data/food_images_raw/chicken_tikka/chicken_tikka_016.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,256
+data/food_images_raw/chicken_tikka/chicken_tikka_017.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,256
+data/food_images_raw/chicken_tikka/chicken_tikka_018.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,288
+data/food_images_raw/chicken_tikka/chicken_tikka_019.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,256
+data/food_images_raw/chicken_tikka/chicken_tikka_020.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,288
+data/food_images_raw/chicken_tikka/chicken_tikka_021.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,288
+data/food_images_raw/chicken_tikka/chicken_tikka_022.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,256
+data/food_images_raw/chicken_tikka/chicken_tikka_023.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,287,384
+data/food_images_raw/chicken_tikka/chicken_tikka_024.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,288
+data/food_images_raw/chicken_tikka/chicken_tikka_025.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,384,288
+data/food_images_raw/chicken_tikka/chicken_tikka_026.jpg,chicken_tikka,16,Tandoori Chicken Tikka,Indian,382,384
+data/food_images_raw/chocolate_cake/chocolate_cake_001.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,289
+data/food_images_raw/chocolate_cake/chocolate_cake_002.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,289
+data/food_images_raw/chocolate_cake/chocolate_cake_003.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,289
+data/food_images_raw/chocolate_cake/chocolate_cake_004.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,288,384
+data/food_images_raw/chocolate_cake/chocolate_cake_005.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_006.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_007.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,288,384
+data/food_images_raw/chocolate_cake/chocolate_cake_008.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_009.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_010.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_011.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_012.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_013.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_014.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_015.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_016.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,324,235
+data/food_images_raw/chocolate_cake/chocolate_cake_017.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,228
+data/food_images_raw/chocolate_cake/chocolate_cake_018.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,229
+data/food_images_raw/chocolate_cake/chocolate_cake_019.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,288,384
+data/food_images_raw/chocolate_cake/chocolate_cake_020.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_021.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,216
+data/food_images_raw/chocolate_cake/chocolate_cake_022.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,287
+data/food_images_raw/chocolate_cake/chocolate_cake_023.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_024.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,288,384
+data/food_images_raw/chocolate_cake/chocolate_cake_025.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,384,288
+data/food_images_raw/chocolate_cake/chocolate_cake_026.jpg,chocolate_cake,17,Chocolate Fudge Cake,Western,288,384
+data/food_images_raw/chole_bhature/chole_bhature_001.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/chole_bhature/chole_bhature_002.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/chole_bhature/chole_bhature_003.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/chole_bhature/chole_bhature_004.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/chole_bhature/chole_bhature_005.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/chole_bhature/chole_bhature_006.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/chole_bhature/chole_bhature_007.jpg,chole_bhature,18,Chole Bhature,North Indian,384,173
+data/food_images_raw/chole_bhature/chole_bhature_008.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/chole_bhature/chole_bhature_009.jpg,chole_bhature,18,Chole Bhature,North Indian,384,256
+data/food_images_raw/chole_bhature/chole_bhature_010.jpg,chole_bhature,18,Chole Bhature,North Indian,216,384
+data/food_images_raw/chole_bhature/chole_bhature_011.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/chole_bhature/chole_bhature_012.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/chole_bhature/chole_bhature_013.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/chole_bhature/chole_bhature_014.jpg,chole_bhature,18,Chole Bhature,North Indian,384,286
+data/food_images_raw/chole_bhature/chole_bhature_015.jpg,chole_bhature,18,Chole Bhature,North Indian,288,384
+data/food_images_raw/chole_bhature/chole_bhature_016.jpg,chole_bhature,18,Chole Bhature,North Indian,384,216
+data/food_images_raw/chole_bhature/chole_bhature_017.jpg,chole_bhature,18,Chole Bhature,North Indian,384,383
+data/food_images_raw/chole_bhature/chole_bhature_018.jpg,chole_bhature,18,Chole Bhature,North Indian,384,266
+data/food_images_raw/chole_bhature/chole_bhature_019.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/chole_bhature/chole_bhature_020.jpg,chole_bhature,18,Chole Bhature,North Indian,256,384
+data/food_images_raw/chole_bhature/chole_bhature_021.jpg,chole_bhature,18,Chole Bhature,North Indian,288,384
+data/food_images_raw/chole_bhature/chole_bhature_022.jpg,chole_bhature,18,Chole Bhature,North Indian,384,216
+data/food_images_raw/chole_bhature/chole_bhature_023.jpg,chole_bhature,18,Chole Bhature,North Indian,384,296
+data/food_images_raw/chole_bhature/chole_bhature_024.jpg,chole_bhature,18,Chole Bhature,North Indian,384,217
+data/food_images_raw/chole_bhature/chole_bhature_025.jpg,chole_bhature,18,Chole Bhature,North Indian,384,284
+data/food_images_raw/chole_bhature/chole_bhature_026.jpg,chole_bhature,18,Chole Bhature,North Indian,384,288
+data/food_images_raw/croissant/croissant_001.jpg,croissant,19,Butter Croissant,French,384,288
+data/food_images_raw/croissant/croissant_002.jpg,croissant,19,Butter Croissant,French,288,384
+data/food_images_raw/croissant/croissant_003.jpg,croissant,19,Butter Croissant,French,384,384
+data/food_images_raw/croissant/croissant_004.jpg,croissant,19,Butter Croissant,French,384,289
+data/food_images_raw/croissant/croissant_005.jpg,croissant,19,Butter Croissant,French,384,288
+data/food_images_raw/croissant/croissant_006.jpg,croissant,19,Butter Croissant,French,289,384
+data/food_images_raw/croissant/croissant_007.jpg,croissant,19,Butter Croissant,French,384,288
+data/food_images_raw/croissant/croissant_008.jpg,croissant,19,Butter Croissant,French,384,209
+data/food_images_raw/croissant/croissant_009.jpg,croissant,19,Butter Croissant,French,384,276
+data/food_images_raw/croissant/croissant_010.jpg,croissant,19,Butter Croissant,French,319,384
+data/food_images_raw/croissant/croissant_011.jpg,croissant,19,Butter Croissant,French,384,288
+data/food_images_raw/croissant/croissant_012.jpg,croissant,19,Butter Croissant,French,384,288
+data/food_images_raw/croissant/croissant_013.jpg,croissant,19,Butter Croissant,French,384,288
+data/food_images_raw/croissant/croissant_014.jpg,croissant,19,Butter Croissant,French,384,384
+data/food_images_raw/croissant/croissant_015.jpg,croissant,19,Butter Croissant,French,384,256
+data/food_images_raw/croissant/croissant_016.jpg,croissant,19,Butter Croissant,French,288,384
+data/food_images_raw/croissant/croissant_017.jpg,croissant,19,Butter Croissant,French,384,288
+data/food_images_raw/croissant/croissant_018.jpg,croissant,19,Butter Croissant,French,384,301
+data/food_images_raw/croissant/croissant_019.jpg,croissant,19,Butter Croissant,French,384,282
+data/food_images_raw/croissant/croissant_020.jpg,croissant,19,Butter Croissant,French,384,255
+data/food_images_raw/croissant/croissant_021.jpg,croissant,19,Butter Croissant,French,384,256
+data/food_images_raw/croissant/croissant_022.jpg,croissant,19,Butter Croissant,French,273,235
+data/food_images_raw/croissant/croissant_023.jpg,croissant,19,Butter Croissant,French,384,256
+data/food_images_raw/croissant/croissant_024.jpg,croissant,19,Butter Croissant,French,384,257
+data/food_images_raw/croissant/croissant_025.jpg,croissant,19,Butter Croissant,French,384,289
+data/food_images_raw/croissant/croissant_026.jpg,croissant,19,Butter Croissant,French,384,256
+data/food_images_raw/curd_rice/curd_rice_001.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,288
+data/food_images_raw/curd_rice/curd_rice_002.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,291
+data/food_images_raw/curd_rice/curd_rice_003.jpg,curd_rice,20,South Indian Curd Rice,South Indian,172,384
+data/food_images_raw/curd_rice/curd_rice_004.jpg,curd_rice,20,South Indian Curd Rice,South Indian,172,384
+data/food_images_raw/curd_rice/curd_rice_005.jpg,curd_rice,20,South Indian Curd Rice,South Indian,288,384
+data/food_images_raw/curd_rice/curd_rice_006.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,216
+data/food_images_raw/curd_rice/curd_rice_007.jpg,curd_rice,20,South Indian Curd Rice,South Indian,358,384
+data/food_images_raw/curd_rice/curd_rice_008.jpg,curd_rice,20,South Indian Curd Rice,South Indian,288,384
+data/food_images_raw/curd_rice/curd_rice_009.jpg,curd_rice,20,South Indian Curd Rice,South Indian,288,384
+data/food_images_raw/curd_rice/curd_rice_010.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,216
+data/food_images_raw/curd_rice/curd_rice_011.jpg,curd_rice,20,South Indian Curd Rice,South Indian,256,384
+data/food_images_raw/curd_rice/curd_rice_012.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,216
+data/food_images_raw/curd_rice/curd_rice_013.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,288
+data/food_images_raw/curd_rice/curd_rice_014.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,288
+data/food_images_raw/curd_rice/curd_rice_015.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,253
+data/food_images_raw/curd_rice/curd_rice_016.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,256
+data/food_images_raw/curd_rice/curd_rice_017.jpg,curd_rice,20,South Indian Curd Rice,South Indian,250,331
+data/food_images_raw/curd_rice/curd_rice_018.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,268
+data/food_images_raw/curd_rice/curd_rice_019.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,288
+data/food_images_raw/curd_rice/curd_rice_020.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,288
+data/food_images_raw/curd_rice/curd_rice_021.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,216
+data/food_images_raw/curd_rice/curd_rice_022.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,253
+data/food_images_raw/curd_rice/curd_rice_023.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,216
+data/food_images_raw/curd_rice/curd_rice_024.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,364
+data/food_images_raw/curd_rice/curd_rice_025.jpg,curd_rice,20,South Indian Curd Rice,South Indian,384,288
+data/food_images_raw/curd_rice/curd_rice_026.jpg,curd_rice,20,South Indian Curd Rice,South Indian,288,384
+data/food_images_raw/dal_makhani/dal_makhani_001.jpg,dal_makhani,21,Dal Makhani,North Indian,384,257
+data/food_images_raw/dal_makhani/dal_makhani_002.jpg,dal_makhani,21,Dal Makhani,North Indian,384,288
+data/food_images_raw/dal_makhani/dal_makhani_003.jpg,dal_makhani,21,Dal Makhani,North Indian,288,384
+data/food_images_raw/dal_makhani/dal_makhani_004.jpg,dal_makhani,21,Dal Makhani,North Indian,384,288
+data/food_images_raw/dal_makhani/dal_makhani_005.jpg,dal_makhani,21,Dal Makhani,North Indian,384,288
+data/food_images_raw/dal_makhani/dal_makhani_006.jpg,dal_makhani,21,Dal Makhani,North Indian,384,288
+data/food_images_raw/dal_makhani/dal_makhani_007.jpg,dal_makhani,21,Dal Makhani,North Indian,384,288
+data/food_images_raw/dal_makhani/dal_makhani_008.jpg,dal_makhani,21,Dal Makhani,North Indian,384,359
+data/food_images_raw/dal_makhani/dal_makhani_009.jpg,dal_makhani,21,Dal Makhani,North Indian,384,288
+data/food_images_raw/dal_makhani/dal_makhani_010.jpg,dal_makhani,21,Dal Makhani,North Indian,384,384
+data/food_images_raw/dal_makhani/dal_makhani_011.jpg,dal_makhani,21,Dal Makhani,North Indian,256,384
+data/food_images_raw/dal_makhani/dal_makhani_012.jpg,dal_makhani,21,Dal Makhani,North Indian,384,288
+data/food_images_raw/dal_makhani/dal_makhani_013.jpg,dal_makhani,21,Dal Makhani,North Indian,375,384
+data/food_images_raw/dal_makhani/dal_makhani_014.jpg,dal_makhani,21,Dal Makhani,North Indian,384,256
+data/food_images_raw/dal_makhani/dal_makhani_015.jpg,dal_makhani,21,Dal Makhani,North Indian,384,257
+data/food_images_raw/dal_makhani/dal_makhani_016.jpg,dal_makhani,21,Dal Makhani,North Indian,384,288
+data/food_images_raw/dal_makhani/dal_makhani_017.jpg,dal_makhani,21,Dal Makhani,North Indian,288,384
+data/food_images_raw/dal_makhani/dal_makhani_018.jpg,dal_makhani,21,Dal Makhani,North Indian,384,288
+data/food_images_raw/dal_makhani/dal_makhani_019.jpg,dal_makhani,21,Dal Makhani,North Indian,384,173
+data/food_images_raw/dal_makhani/dal_makhani_020.jpg,dal_makhani,21,Dal Makhani,North Indian,384,288
+data/food_images_raw/dal_makhani/dal_makhani_021.jpg,dal_makhani,21,Dal Makhani,North Indian,384,176
+data/food_images_raw/dal_makhani/dal_makhani_022.jpg,dal_makhani,21,Dal Makhani,North Indian,256,384
+data/food_images_raw/dal_makhani/dal_makhani_023.jpg,dal_makhani,21,Dal Makhani,North Indian,216,384
+data/food_images_raw/dal_makhani/dal_makhani_024.jpg,dal_makhani,21,Dal Makhani,North Indian,384,288
+data/food_images_raw/dal_makhani/dal_makhani_025.jpg,dal_makhani,21,Dal Makhani,North Indian,329,384
+data/food_images_raw/dal_makhani/dal_makhani_026.jpg,dal_makhani,21,Dal Makhani,North Indian,384,384
+data/food_images_raw/dal_tadka/dal_tadka_001.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,307,384
+data/food_images_raw/dal_tadka/dal_tadka_002.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,288,384
+data/food_images_raw/dal_tadka/dal_tadka_003.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,216,384
+data/food_images_raw/dal_tadka/dal_tadka_004.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,256
+data/food_images_raw/dal_tadka/dal_tadka_005.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,288
+data/food_images_raw/dal_tadka/dal_tadka_006.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,287,384
+data/food_images_raw/dal_tadka/dal_tadka_007.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,379
+data/food_images_raw/dal_tadka/dal_tadka_008.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,216
+data/food_images_raw/dal_tadka/dal_tadka_009.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,384
+data/food_images_raw/dal_tadka/dal_tadka_010.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,288
+data/food_images_raw/dal_tadka/dal_tadka_011.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,384
+data/food_images_raw/dal_tadka/dal_tadka_012.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,255
+data/food_images_raw/dal_tadka/dal_tadka_013.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,288,384
+data/food_images_raw/dal_tadka/dal_tadka_014.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,332
+data/food_images_raw/dal_tadka/dal_tadka_015.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,256,384
+data/food_images_raw/dal_tadka/dal_tadka_016.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,256
+data/food_images_raw/dal_tadka/dal_tadka_017.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,288
+data/food_images_raw/dal_tadka/dal_tadka_018.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,288,384
+data/food_images_raw/dal_tadka/dal_tadka_019.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,288,384
+data/food_images_raw/dal_tadka/dal_tadka_020.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,274,384
+data/food_images_raw/dal_tadka/dal_tadka_021.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,288
+data/food_images_raw/dal_tadka/dal_tadka_022.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,254
+data/food_images_raw/dal_tadka/dal_tadka_023.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,216
+data/food_images_raw/dal_tadka/dal_tadka_024.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,288
+data/food_images_raw/dal_tadka/dal_tadka_025.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,288,384
+data/food_images_raw/dal_tadka/dal_tadka_026.jpg,dal_tadka,22,Yellow Dal Tadka,Indian,384,288
+data/food_images_raw/dhokla/dhokla_001.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,233
+data/food_images_raw/dhokla/dhokla_002.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,288
+data/food_images_raw/dhokla/dhokla_003.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,216
+data/food_images_raw/dhokla/dhokla_004.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,150
+data/food_images_raw/dhokla/dhokla_005.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,384
+data/food_images_raw/dhokla/dhokla_006.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,190
+data/food_images_raw/dhokla/dhokla_007.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,384
+data/food_images_raw/dhokla/dhokla_008.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,384
+data/food_images_raw/dhokla/dhokla_009.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,210
+data/food_images_raw/dhokla/dhokla_010.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,280
+data/food_images_raw/dhokla/dhokla_011.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,256
+data/food_images_raw/dhokla/dhokla_012.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,382
+data/food_images_raw/dhokla/dhokla_013.jpg,dhokla,23,Khaman Dhokla,Gujarati,267,384
+data/food_images_raw/dhokla/dhokla_014.jpg,dhokla,23,Khaman Dhokla,Gujarati,288,384
+data/food_images_raw/dhokla/dhokla_015.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,255
+data/food_images_raw/dhokla/dhokla_016.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,383
+data/food_images_raw/dhokla/dhokla_017.jpg,dhokla,23,Khaman Dhokla,Gujarati,254,384
+data/food_images_raw/dhokla/dhokla_018.jpg,dhokla,23,Khaman Dhokla,Gujarati,288,384
+data/food_images_raw/dhokla/dhokla_019.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,288
+data/food_images_raw/dhokla/dhokla_020.jpg,dhokla,23,Khaman Dhokla,Gujarati,216,384
+data/food_images_raw/dhokla/dhokla_021.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,255
+data/food_images_raw/dhokla/dhokla_022.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,260
+data/food_images_raw/dhokla/dhokla_023.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,255
+data/food_images_raw/dhokla/dhokla_024.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,255
+data/food_images_raw/dhokla/dhokla_025.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,255
+data/food_images_raw/dhokla/dhokla_026.jpg,dhokla,23,Khaman Dhokla,Gujarati,384,192
+data/food_images_raw/dim_sum/dim_sum_001.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_002.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_003.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_004.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,307
+data/food_images_raw/dim_sum/dim_sum_005.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_006.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_007.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,288,384
+data/food_images_raw/dim_sum/dim_sum_008.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_009.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_010.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_011.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_012.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,288,384
+data/food_images_raw/dim_sum/dim_sum_013.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,257
+data/food_images_raw/dim_sum/dim_sum_014.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,257
+data/food_images_raw/dim_sum/dim_sum_015.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,288,384
+data/food_images_raw/dim_sum/dim_sum_016.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_017.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_018.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_019.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_020.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_021.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,288,384
+data/food_images_raw/dim_sum/dim_sum_022.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_023.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/dim_sum/dim_sum_024.jpg,dim_sum,24,Steamed Dim Sum Dumplings,Asian,384,288
+data/food_images_raw/donut/donut_001.jpg,donut,25,Glazed Ring Doughnut,Western,288,384
+data/food_images_raw/donut/donut_002.jpg,donut,25,Glazed Ring Doughnut,Western,288,384
+data/food_images_raw/donut/donut_003.jpg,donut,25,Glazed Ring Doughnut,Western,288,384
+data/food_images_raw/donut/donut_004.jpg,donut,25,Glazed Ring Doughnut,Western,384,288
+data/food_images_raw/donut/donut_005.jpg,donut,25,Glazed Ring Doughnut,Western,288,384
+data/food_images_raw/donut/donut_006.jpg,donut,25,Glazed Ring Doughnut,Western,384,251
+data/food_images_raw/donut/donut_007.jpg,donut,25,Glazed Ring Doughnut,Western,384,337
+data/food_images_raw/donut/donut_008.jpg,donut,25,Glazed Ring Doughnut,Western,288,384
+data/food_images_raw/donut/donut_009.jpg,donut,25,Glazed Ring Doughnut,Western,384,288
+data/food_images_raw/donut/donut_010.jpg,donut,25,Glazed Ring Doughnut,Western,288,384
+data/food_images_raw/donut/donut_011.jpg,donut,25,Glazed Ring Doughnut,Western,384,288
+data/food_images_raw/donut/donut_012.jpg,donut,25,Glazed Ring Doughnut,Western,384,303
+data/food_images_raw/donut/donut_013.jpg,donut,25,Glazed Ring Doughnut,Western,384,379
+data/food_images_raw/donut/donut_014.jpg,donut,25,Glazed Ring Doughnut,Western,384,288
+data/food_images_raw/donut/donut_015.jpg,donut,25,Glazed Ring Doughnut,Western,384,216
+data/food_images_raw/donut/donut_016.jpg,donut,25,Glazed Ring Doughnut,Western,384,288
+data/food_images_raw/donut/donut_017.jpg,donut,25,Glazed Ring Doughnut,Western,384,330
+data/food_images_raw/donut/donut_018.jpg,donut,25,Glazed Ring Doughnut,Western,384,288
+data/food_images_raw/donut/donut_019.jpg,donut,25,Glazed Ring Doughnut,Western,346,384
+data/food_images_raw/donut/donut_020.jpg,donut,25,Glazed Ring Doughnut,Western,289,384
+data/food_images_raw/donut/donut_021.jpg,donut,25,Glazed Ring Doughnut,Western,384,325
+data/food_images_raw/donut/donut_022.jpg,donut,25,Glazed Ring Doughnut,Western,384,288
+data/food_images_raw/donut/donut_023.jpg,donut,25,Glazed Ring Doughnut,Western,288,384
+data/food_images_raw/donut/donut_024.jpg,donut,25,Glazed Ring Doughnut,Western,288,384
+data/food_images_raw/egg_curry/egg_curry_001.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,256
+data/food_images_raw/egg_curry/egg_curry_002.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,384
+data/food_images_raw/egg_curry/egg_curry_003.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,288
+data/food_images_raw/egg_curry/egg_curry_004.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,256
+data/food_images_raw/egg_curry/egg_curry_005.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,274
+data/food_images_raw/egg_curry/egg_curry_006.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,288
+data/food_images_raw/egg_curry/egg_curry_007.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,283
+data/food_images_raw/egg_curry/egg_curry_008.jpg,egg_curry,26,Boiled Egg Curry,Indian,288,384
+data/food_images_raw/egg_curry/egg_curry_009.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,256
+data/food_images_raw/egg_curry/egg_curry_010.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,288
+data/food_images_raw/egg_curry/egg_curry_011.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,288
+data/food_images_raw/egg_curry/egg_curry_012.jpg,egg_curry,26,Boiled Egg Curry,Indian,288,384
+data/food_images_raw/egg_curry/egg_curry_013.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,288
+data/food_images_raw/egg_curry/egg_curry_014.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,288
+data/food_images_raw/egg_curry/egg_curry_015.jpg,egg_curry,26,Boiled Egg Curry,Indian,384,288
+data/food_images_raw/egg_curry/egg_curry_016.jpg,egg_curry,26,Boiled Egg Curry,Indian,285,384
+data/food_images_raw/egg_curry/egg_curry_017.jpg,egg_curry,26,Boiled Egg Curry,Indian,288,384
+data/food_images_raw/egg_curry/egg_curry_018.jpg,egg_curry,26,Boiled Egg Curry,Indian,216,384
+data/food_images_raw/egg_curry/egg_curry_019.jpg,egg_curry,26,Boiled Egg Curry,Indian,216,384
+data/food_images_raw/falafel_wrap/falafel_wrap_001.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,288,384
+data/food_images_raw/falafel_wrap/falafel_wrap_002.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_003.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_004.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_005.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,288,384
+data/food_images_raw/falafel_wrap/falafel_wrap_006.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,216
+data/food_images_raw/falafel_wrap/falafel_wrap_007.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,351
+data/food_images_raw/falafel_wrap/falafel_wrap_008.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,183
+data/food_images_raw/falafel_wrap/falafel_wrap_009.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,251
+data/food_images_raw/falafel_wrap/falafel_wrap_010.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,227
+data/food_images_raw/falafel_wrap/falafel_wrap_011.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_012.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_013.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,287
+data/food_images_raw/falafel_wrap/falafel_wrap_014.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_015.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_016.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_017.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_018.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_019.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_020.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,256
+data/food_images_raw/falafel_wrap/falafel_wrap_021.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,256
+data/food_images_raw/falafel_wrap/falafel_wrap_022.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,300,300
+data/food_images_raw/falafel_wrap/falafel_wrap_023.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,288
+data/food_images_raw/falafel_wrap/falafel_wrap_024.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,256
+data/food_images_raw/falafel_wrap/falafel_wrap_025.jpg,falafel_wrap,27,Falafel Pita Wrap,Middle Eastern,384,256
+data/food_images_raw/fish_curry/fish_curry_001.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,288,384
+data/food_images_raw/fish_curry/fish_curry_002.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,384,288
+data/food_images_raw/fish_curry/fish_curry_003.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,384,349
+data/food_images_raw/fish_curry/fish_curry_004.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,384,288
+data/food_images_raw/fish_curry/fish_curry_005.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,384,254
+data/food_images_raw/fish_curry/fish_curry_006.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,381,384
+data/food_images_raw/fish_curry/fish_curry_007.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,384,306
+data/food_images_raw/fish_curry/fish_curry_008.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,289,384
+data/food_images_raw/fish_curry/fish_curry_009.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,288,384
+data/food_images_raw/fish_curry/fish_curry_010.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,384,288
+data/food_images_raw/fish_curry/fish_curry_011.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,234,384
+data/food_images_raw/fish_curry/fish_curry_012.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,234,384
+data/food_images_raw/fish_curry/fish_curry_013.jpg,fish_curry,28,Spiced Fish Curry,Coastal Indian,288,384
+data/food_images_raw/french_fries/french_fries_001.jpg,french_fries,29,French Fries,American,384,296
+data/food_images_raw/french_fries/french_fries_002.jpg,french_fries,29,French Fries,American,319,384
+data/food_images_raw/french_fries/french_fries_003.jpg,french_fries,29,French Fries,American,384,384
+data/food_images_raw/french_fries/french_fries_004.jpg,french_fries,29,French Fries,American,384,288
+data/food_images_raw/french_fries/french_fries_005.jpg,french_fries,29,French Fries,American,384,257
+data/food_images_raw/french_fries/french_fries_006.jpg,french_fries,29,French Fries,American,384,288
+data/food_images_raw/french_fries/french_fries_007.jpg,french_fries,29,French Fries,American,384,257
+data/food_images_raw/french_fries/french_fries_008.jpg,french_fries,29,French Fries,American,384,288
+data/food_images_raw/french_fries/french_fries_009.jpg,french_fries,29,French Fries,American,384,288
+data/food_images_raw/french_fries/french_fries_010.jpg,french_fries,29,French Fries,American,384,288
+data/food_images_raw/french_fries/french_fries_011.jpg,french_fries,29,French Fries,American,384,384
+data/food_images_raw/french_fries/french_fries_012.jpg,french_fries,29,French Fries,American,384,288
+data/food_images_raw/french_fries/french_fries_013.jpg,french_fries,29,French Fries,American,384,256
+data/food_images_raw/french_fries/french_fries_014.jpg,french_fries,29,French Fries,American,384,256
+data/food_images_raw/french_fries/french_fries_015.jpg,french_fries,29,French Fries,American,384,288
+data/food_images_raw/french_fries/french_fries_016.jpg,french_fries,29,French Fries,American,384,288
+data/food_images_raw/french_fries/french_fries_017.jpg,french_fries,29,French Fries,American,246,365
+data/food_images_raw/french_fries/french_fries_018.jpg,french_fries,29,French Fries,American,384,288
+data/food_images_raw/french_fries/french_fries_019.jpg,french_fries,29,French Fries,American,384,384
+data/food_images_raw/french_fries/french_fries_020.jpg,french_fries,29,French Fries,American,384,271
+data/food_images_raw/french_fries/french_fries_021.jpg,french_fries,29,French Fries,American,384,288
+data/food_images_raw/french_fries/french_fries_022.jpg,french_fries,29,French Fries,American,384,177
+data/food_images_raw/french_fries/french_fries_023.jpg,french_fries,29,French Fries,American,176,245
+data/food_images_raw/french_toast/french_toast_001.jpg,french_toast,30,Classic French Toast,Western,384,255
+data/food_images_raw/french_toast/french_toast_002.jpg,french_toast,30,Classic French Toast,Western,384,255
+data/food_images_raw/french_toast/french_toast_003.jpg,french_toast,30,Classic French Toast,Western,384,274
+data/food_images_raw/french_toast/french_toast_004.jpg,french_toast,30,Classic French Toast,Western,384,289
+data/food_images_raw/french_toast/french_toast_005.jpg,french_toast,30,Classic French Toast,Western,256,384
+data/food_images_raw/french_toast/french_toast_006.jpg,french_toast,30,Classic French Toast,Western,384,288
+data/food_images_raw/french_toast/french_toast_007.jpg,french_toast,30,Classic French Toast,Western,384,289
+data/food_images_raw/french_toast/french_toast_008.jpg,french_toast,30,Classic French Toast,Western,384,289
+data/food_images_raw/french_toast/french_toast_009.jpg,french_toast,30,Classic French Toast,Western,384,384
+data/food_images_raw/french_toast/french_toast_010.jpg,french_toast,30,Classic French Toast,Western,384,288
+data/food_images_raw/fried_chicken/fried_chicken_001.jpg,fried_chicken,31,Crispy Fried Chicken,American,266,384
+data/food_images_raw/fried_chicken/fried_chicken_002.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,288
+data/food_images_raw/fried_chicken/fried_chicken_003.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,384
+data/food_images_raw/fried_chicken/fried_chicken_004.jpg,fried_chicken,31,Crispy Fried Chicken,American,288,384
+data/food_images_raw/fried_chicken/fried_chicken_005.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,301
+data/food_images_raw/fried_chicken/fried_chicken_006.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,216
+data/food_images_raw/fried_chicken/fried_chicken_007.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,281
+data/food_images_raw/fried_chicken/fried_chicken_008.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,256
+data/food_images_raw/fried_chicken/fried_chicken_009.jpg,fried_chicken,31,Crispy Fried Chicken,American,263,384
+data/food_images_raw/fried_chicken/fried_chicken_010.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,266
+data/food_images_raw/fried_chicken/fried_chicken_011.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,289
+data/food_images_raw/fried_chicken/fried_chicken_012.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,384
+data/food_images_raw/fried_chicken/fried_chicken_013.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,260
+data/food_images_raw/fried_chicken/fried_chicken_014.jpg,fried_chicken,31,Crispy Fried Chicken,American,288,384
+data/food_images_raw/fried_chicken/fried_chicken_015.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,256
+data/food_images_raw/fried_chicken/fried_chicken_016.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,263
+data/food_images_raw/fried_chicken/fried_chicken_017.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,288
+data/food_images_raw/fried_chicken/fried_chicken_018.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,263
+data/food_images_raw/fried_chicken/fried_chicken_019.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,225
+data/food_images_raw/fried_chicken/fried_chicken_020.jpg,fried_chicken,31,Crispy Fried Chicken,American,282,384
+data/food_images_raw/fried_chicken/fried_chicken_021.jpg,fried_chicken,31,Crispy Fried Chicken,American,231,384
+data/food_images_raw/fried_chicken/fried_chicken_022.jpg,fried_chicken,31,Crispy Fried Chicken,American,384,384
