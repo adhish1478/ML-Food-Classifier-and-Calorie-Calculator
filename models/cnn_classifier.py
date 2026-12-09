@@ -470,17 +470,27 @@ class FoodClassifier:
                 cx_logits = self.convnext_model(cx_tensor)
                 cx_probs = torch.softmax(cx_logits, dim=-1).squeeze(0)
 
-                # Align ConvNeXt probabilities into self.food_keys order and blend gently (85/15) with SigLIP
+                # Align ConvNeXt probabilities into self.food_keys order and blend with SigLIP.
+                # If ConvNeXt was trained on a subset of classes, preserve SigLIP probability mass
+                # on unseen classes so they are never crushed by missing ConvNeXt logits.
                 sig_sims = (img_embeds @ self.base_text_embeds.T) * logit_scale
                 sig_probs = sig_sims.softmax(dim=-1).squeeze(0)
 
                 aligned_cx = torch.zeros_like(sig_probs)
+                in_cx_mask = torch.zeros_like(sig_probs, dtype=torch.bool)
                 cx_map = {name: idx for idx, name in enumerate(self.convnext_classes)}
                 for i, k in enumerate(self.food_keys):
                     if k in cx_map:
                         aligned_cx[i] = cx_probs[cx_map[k]]
+                        in_cx_mask[i] = True
 
-                base_probs = 0.85 * aligned_cx + 0.15 * sig_probs
+                if in_cx_mask.all():
+                    base_probs = 0.85 * aligned_cx + 0.15 * sig_probs
+                else:
+                    cx_mass = sig_probs[in_cx_mask].sum().clamp(min=1e-6)
+                    base_probs = sig_probs.clone()
+                    base_probs[in_cx_mask] = 0.85 * (aligned_cx[in_cx_mask] * cx_mass) + 0.15 * sig_probs[in_cx_mask]
+                    base_probs = base_probs / base_probs.sum().clamp(min=1e-8)
             else:
                 base_sims = (img_embeds @ self.base_text_embeds.T) * logit_scale
                 base_probs = base_sims.softmax(dim=-1).squeeze(0)

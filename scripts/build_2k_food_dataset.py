@@ -18,6 +18,7 @@ import hashlib
 import argparse
 import urllib.request
 import urllib.parse
+import urllib.error
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from PIL import Image
 
@@ -123,6 +124,28 @@ def get_queries_for_class(food_key: str) -> list:
     return [display, f"{clean_key} food", f"{display} dish", clean_key]
 
 
+def _urlopen_with_retry(url: str, timeout: int = 15, max_retries: int = 4) -> bytes:
+    """Fetches URL bytes with exponential backoff on HTTP 429 / 503 rate limits."""
+    delay = 1.5
+    for attempt in range(max_retries):
+        try:
+            req = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and attempt < max_retries - 1:
+                time.sleep(delay)
+                delay *= 2.0
+                continue
+            raise
+        except Exception:
+            if attempt < max_retries - 1:
+                time.sleep(0.8)
+                continue
+            raise
+    return b""
+
+
 def search_wikimedia_candidates(query: str, limit: int = 50, offset: int = 0) -> list:
     encoded = urllib.parse.quote(query)
     url = (
@@ -130,9 +153,8 @@ def search_wikimedia_candidates(query: str, limit: int = 50, offset: int = 0) ->
         f"action=query&generator=search&gsrsearch={encoded}&gsrnamespace=6"
         f"&gsrlimit={limit}&gsroffset={offset}&prop=imageinfo&iiprop=url|mime&iiurlwidth=400&format=json"
     )
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+    raw = _urlopen_with_retry(url, timeout=15)
+    data = json.loads(raw.decode("utf-8"))
     raw_pages = data.get("query", {}).get("pages", {})
     pages = sorted(raw_pages.values(), key=lambda p: p.get("index", 999))
 
@@ -150,14 +172,13 @@ def search_wikimedia_candidates(query: str, limit: int = 50, offset: int = 0) ->
         thumb = info.get("thumburl") or info.get("url")
         if thumb and thumb.startswith("http"):
             urls.append(thumb)
+    time.sleep(0.15)  # Polite API pacing to prevent HTTP 429 throttling
     return urls
 
 
 def fetch_and_save_image(url: str, out_path: str, seen_hashes: set, max_dim: int = 384) -> bool:
     try:
-        req = urllib.request.Request(url, headers=HEADERS)
-        with urllib.request.urlopen(req, timeout=12) as resp:
-            raw_bytes = resp.read()
+        raw_bytes = _urlopen_with_retry(url, timeout=12, max_retries=3)
         if len(raw_bytes) < 4096:
             return False
         img = Image.open(io.BytesIO(raw_bytes))
@@ -282,7 +303,7 @@ def build_manifest(raw_dir: str, manifest_path: str) -> int:
 def main():
     parser = argparse.ArgumentParser(description="Download 2,000+ real food images across 100 classes.")
     parser.add_argument("--images-per-class", type=int, default=26, help="Target raw images per class (default: 26 -> ~2,600 total)")
-    parser.add_argument("--workers", type=int, default=8, help="Concurrent download threads (default: 8)")
+    parser.add_argument("--workers", type=int, default=2, help="Concurrent download threads (default: 2 to avoid HTTP 429)")
     parser.add_argument("--out-dir", type=str, default=os.path.join(PROJECT_ROOT, "data", "food_images_raw"))
     args = parser.parse_args()
 

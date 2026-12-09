@@ -41,36 +41,20 @@ RGB Input Image
 
 Run these commands in **PowerShell** inside your activated Python 3.11 `.venv` on your Windows laptop:
 
-### Step 1: Pull the New Branch
+### One-Command Launch (Pull, Resume 2k Dataset, Augment, Train & Start App)
 ```powershell
-git fetch origin
-git checkout feat/2k-convnext-siglip
 git pull origin feat/2k-convnext-siglip
+python scripts/run_windows_pipeline.py
 ```
+*(Automatically skips already-downloaded classes, downloads the remaining dishes with HTTP 429 rate-limit protection, augments training data, fine-tunes `ConvNeXt-Tiny` with zero RAM bloat, and starts Streamlit.)*
 
-### Step 2: Build the 2,000+ Food Image Dataset (~2–3 mins)
+### Or Run Steps Individually
 ```powershell
-python scripts/build_2k_food_dataset.py --images-per-class 26 --workers 8
-```
-*(Downloads ~2,500+ verified real food images across all 100 classes into `data/food_images_raw/`.)*
-
-### Step 3: Split & Augment the Training Dataset (~1 min)
-```powershell
+python scripts/build_2k_food_dataset.py --images-per-class 26 --workers 2
 python scripts/augment_dataset.py --aug-factor 4 --min-per-class 75
-```
-*(Creates stratified `train_augmented` with 7,500+ images, untouched `val` & `test` splits, and `reports/figures/fig_augmentation_pipeline.png`.)*
-
-### Step 4: Fine-Tune ConvNeXt-Tiny on RTX 3050 CUDA (~5–10 mins)
-```powershell
 python scripts/train_convnext.py --batch-size 32 --warmup-epochs 4 --finetune-epochs 14
-```
-*(Trains with CUDA Mixed Precision AMP, evaluates Top-1 / Top-3 / Top-5 / Macro F1 on the unseen test split, saves `models/convnext_food_classifier.pt`, and plots `fig_convnext_training_curves.png` + `fig_convnext_confusion_matrix.png`.)*
-
-### Step 5: Launch NutriVision Web App
-```powershell
 streamlit run app.py
 ```
-*(On first launch, Google SigLIP `google/siglip-base-patch16-224` downloads once and caches locally, while Tier 1 automatically uses your freshly trained `ConvNeXt-Tiny` weights!)*
 
 ---
 
